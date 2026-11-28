@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T22:17:34.485504+00:00",
+  "updatedAt": "2026-11-28T23:17:34.981183+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -26,7 +26,7 @@
         {
           "rank": 3,
           "username": "Owner",
-          "minesPlaced": 171072,
+          "minesPlaced": 172800,
           "playerRank": 27,
           "kills": 90,
           "deaths": 133,
@@ -426,7 +426,7 @@
         {
           "rank": 4,
           "username": "Owner",
-          "minesPlaced": 60668,
+          "minesPlaced": 62396,
           "playerRank": 27,
           "kills": 90,
           "deaths": 133,
