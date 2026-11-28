@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T21:16:35.036384+00:00",
+  "updatedAt": "2026-11-28T22:17:34.485504+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -44,7 +44,7 @@
         {
           "rank": 5,
           "username": "LoveSick",
-          "minesPlaced": 147390,
+          "minesPlaced": 148546,
           "playerRank": 31,
           "kills": 136,
           "deaths": 221,
@@ -313,6 +313,15 @@
         },
         {
           "rank": 35,
+          "username": "Hi",
+          "minesPlaced": 147,
+          "playerRank": 27,
+          "kills": 0,
+          "deaths": 1,
+          "kdRatio": 0.0
+        },
+        {
+          "rank": 36,
           "username": "Foxic",
           "minesPlaced": 102,
           "playerRank": 27,
@@ -321,7 +330,7 @@
           "kdRatio": 0.10344827586206896
         },
         {
-          "rank": 36,
+          "rank": 37,
           "username": "Athena",
           "minesPlaced": 97,
           "playerRank": 27,
@@ -330,7 +339,7 @@
           "kdRatio": 0.0
         },
         {
-          "rank": 37,
+          "rank": 38,
           "username": "IsraelGK-67.72",
           "minesPlaced": 97,
           "playerRank": 27,
@@ -339,7 +348,7 @@
           "kdRatio": 0.0
         },
         {
-          "rank": 38,
+          "rank": 39,
           "username": "Claude",
           "minesPlaced": 84,
           "playerRank": 31,
@@ -348,7 +357,7 @@
           "kdRatio": 0.0
         },
         {
-          "rank": 39,
+          "rank": 40,
           "username": "test1",
           "minesPlaced": 5,
           "playerRank": 27,
@@ -357,7 +366,7 @@
           "kdRatio": 0.0
         },
         {
-          "rank": 40,
+          "rank": 41,
           "username": "Emin2010",
           "minesPlaced": 2,
           "playerRank": 27,
@@ -366,7 +375,7 @@
           "kdRatio": 0.0
         },
         {
-          "rank": 41,
+          "rank": 42,
           "username": "123",
           "minesPlaced": 1,
           "playerRank": 27,
@@ -375,7 +384,7 @@
           "kdRatio": 0.0
         },
         {
-          "rank": 42,
+          "rank": 43,
           "username": "Creative",
           "minesPlaced": 1,
           "playerRank": 27,
@@ -426,7 +435,7 @@
         {
           "rank": 5,
           "username": "LoveSick",
-          "minesPlaced": 40815,
+          "minesPlaced": 41971,
           "playerRank": 31,
           "kills": 136,
           "deaths": 221,
@@ -506,6 +515,15 @@
         },
         {
           "rank": 14,
+          "username": "Hi",
+          "minesPlaced": 147,
+          "playerRank": 27,
+          "kills": 0,
+          "deaths": 1,
+          "kdRatio": 0.0
+        },
+        {
+          "rank": 15,
           "username": "Athena",
           "minesPlaced": 9,
           "playerRank": 27,
@@ -514,7 +532,7 @@
           "kdRatio": 0.0
         },
         {
-          "rank": 15,
+          "rank": 16,
           "username": "Emin2010",
           "minesPlaced": 2,
           "playerRank": 27,
