@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T14:25:34.226027+00:00",
+  "updatedAt": "2026-11-29T15:25:34.653504+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -8,7 +8,7 @@
         {
           "rank": 1,
           "username": "RebarFw",
-          "minesPlaced": 1321394,
+          "minesPlaced": 1379567,
           "playerRank": 31,
           "kills": 207,
           "deaths": 169,
@@ -44,11 +44,11 @@
         {
           "rank": 5,
           "username": "LoveSick",
-          "minesPlaced": 152046,
+          "minesPlaced": 152101,
           "playerRank": 31,
           "kills": 136,
-          "deaths": 221,
-          "kdRatio": 0.6153846153846154
+          "deaths": 224,
+          "kdRatio": 0.6071428571428571
         },
         {
           "rank": 6,
@@ -245,8 +245,8 @@
           "minesPlaced": 4446,
           "playerRank": 27,
           "kills": 3,
-          "deaths": 47,
-          "kdRatio": 0.06382978723404255
+          "deaths": 49,
+          "kdRatio": 0.061224489795918366
         },
         {
           "rank": 28,
@@ -399,7 +399,7 @@
         {
           "rank": 1,
           "username": "RebarFw",
-          "minesPlaced": 1139010,
+          "minesPlaced": 1197183,
           "playerRank": 31,
           "kills": 207,
           "deaths": 169,
@@ -435,11 +435,11 @@
         {
           "rank": 5,
           "username": "LoveSick",
-          "minesPlaced": 45471,
+          "minesPlaced": 45526,
           "playerRank": 31,
           "kills": 136,
-          "deaths": 221,
-          "kdRatio": 0.6153846153846154
+          "deaths": 224,
+          "kdRatio": 0.6071428571428571
         },
         {
           "rank": 6,
@@ -483,8 +483,8 @@
           "minesPlaced": 4446,
           "playerRank": 27,
           "kills": 3,
-          "deaths": 47,
-          "kdRatio": 0.06382978723404255
+          "deaths": 49,
+          "kdRatio": 0.061224489795918366
         },
         {
           "rank": 11,
