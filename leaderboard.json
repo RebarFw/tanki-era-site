@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T09:22:34.850282+00:00",
+  "updatedAt": "2026-11-29T10:23:34.336165+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -44,7 +44,7 @@
         {
           "rank": 5,
           "username": "LoveSick",
-          "minesPlaced": 148546,
+          "minesPlaced": 152046,
           "playerRank": 31,
           "kills": 136,
           "deaths": 221,
@@ -62,7 +62,7 @@
         {
           "rank": 7,
           "username": "ddd",
-          "minesPlaced": 77743,
+          "minesPlaced": 77880,
           "playerRank": 27,
           "kills": 113,
           "deaths": 83,
@@ -435,7 +435,7 @@
         {
           "rank": 5,
           "username": "LoveSick",
-          "minesPlaced": 41971,
+          "minesPlaced": 45471,
           "playerRank": 31,
           "kills": 136,
           "deaths": 221,
@@ -462,7 +462,7 @@
         {
           "rank": 8,
           "username": "ddd",
-          "minesPlaced": 5857,
+          "minesPlaced": 5994,
           "playerRank": 27,
           "kills": 113,
           "deaths": 83,
