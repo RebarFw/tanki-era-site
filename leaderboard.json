@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T04:20:34.428880+00:00",
+  "updatedAt": "2026-11-29T05:20:34.905974+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -125,7 +125,7 @@
         {
           "rank": 14,
           "username": "After",
-          "minesPlaced": 13924,
+          "minesPlaced": 14077,
           "playerRank": 27,
           "kills": 10,
           "deaths": 17,
@@ -471,7 +471,7 @@
         {
           "rank": 9,
           "username": "After",
-          "minesPlaced": 4981,
+          "minesPlaced": 5134,
           "playerRank": 27,
           "kills": 10,
           "deaths": 17,
