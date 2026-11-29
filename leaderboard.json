@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T12:24:34.306399+00:00",
+  "updatedAt": "2026-11-29T13:24:34.771999+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -17,11 +17,11 @@
         {
           "rank": 2,
           "username": "Love",
-          "minesPlaced": 187350,
+          "minesPlaced": 201815,
           "playerRank": 27,
-          "kills": 37,
+          "kills": 38,
           "deaths": 45,
-          "kdRatio": 0.8222222222222222
+          "kdRatio": 0.8444444444444444
         },
         {
           "rank": 3,
@@ -35,11 +35,11 @@
         {
           "rank": 4,
           "username": "Lukas",
-          "minesPlaced": 161131,
+          "minesPlaced": 161226,
           "playerRank": 27,
           "kills": 67,
-          "deaths": 97,
-          "kdRatio": 0.6907216494845361
+          "deaths": 98,
+          "kdRatio": 0.6836734693877551
         },
         {
           "rank": 5,
@@ -408,20 +408,20 @@
         {
           "rank": 2,
           "username": "Lukas",
-          "minesPlaced": 134368,
+          "minesPlaced": 134463,
           "playerRank": 27,
           "kills": 67,
-          "deaths": 97,
-          "kdRatio": 0.6907216494845361
+          "deaths": 98,
+          "kdRatio": 0.6836734693877551
         },
         {
           "rank": 3,
           "username": "Love",
-          "minesPlaced": 99297,
+          "minesPlaced": 113762,
           "playerRank": 27,
-          "kills": 37,
+          "kills": 38,
           "deaths": 45,
-          "kdRatio": 0.8222222222222222
+          "kdRatio": 0.8444444444444444
         },
         {
           "rank": 4,
