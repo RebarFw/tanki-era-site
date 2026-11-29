@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T15:25:34.653504+00:00",
+  "updatedAt": "2026-11-29T16:26:34.182507+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -25,21 +25,21 @@
         },
         {
           "rank": 3,
+          "username": "Lukas",
+          "minesPlaced": 178534,
+          "playerRank": 27,
+          "kills": 67,
+          "deaths": 99,
+          "kdRatio": 0.6767676767676768
+        },
+        {
+          "rank": 4,
           "username": "Owner",
           "minesPlaced": 172800,
           "playerRank": 27,
           "kills": 90,
           "deaths": 133,
           "kdRatio": 0.6766917293233082
-        },
-        {
-          "rank": 4,
-          "username": "Lukas",
-          "minesPlaced": 163823,
-          "playerRank": 27,
-          "kills": 67,
-          "deaths": 98,
-          "kdRatio": 0.6836734693877551
         },
         {
           "rank": 5,
@@ -408,11 +408,11 @@
         {
           "rank": 2,
           "username": "Lukas",
-          "minesPlaced": 137060,
+          "minesPlaced": 151772,
           "playerRank": 27,
           "kills": 67,
-          "deaths": 98,
-          "kdRatio": 0.6836734693877551
+          "deaths": 99,
+          "kdRatio": 0.6767676767676768
         },
         {
           "rank": 3,
