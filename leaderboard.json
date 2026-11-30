@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T23:29:34.443857+00:00",
+  "updatedAt": "2026-11-30T00:29:34.893795+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -395,155 +395,10 @@
       ]
     },
     "weekly": {
-      "entries": [
-        {
-          "rank": 1,
-          "username": "RebarFw",
-          "minesPlaced": 1265780,
-          "playerRank": 31,
-          "kills": 211,
-          "deaths": 169,
-          "kdRatio": 1.2485207100591715
-        },
-        {
-          "rank": 2,
-          "username": "Lukas",
-          "minesPlaced": 154526,
-          "playerRank": 27,
-          "kills": 67,
-          "deaths": 100,
-          "kdRatio": 0.67
-        },
-        {
-          "rank": 3,
-          "username": "Love",
-          "minesPlaced": 113762,
-          "playerRank": 27,
-          "kills": 38,
-          "deaths": 45,
-          "kdRatio": 0.8444444444444444
-        },
-        {
-          "rank": 4,
-          "username": "Owner",
-          "minesPlaced": 65331,
-          "playerRank": 27,
-          "kills": 90,
-          "deaths": 133,
-          "kdRatio": 0.6766917293233082
-        },
-        {
-          "rank": 5,
-          "username": "LoveSick",
-          "minesPlaced": 47242,
-          "playerRank": 31,
-          "kills": 136,
-          "deaths": 235,
-          "kdRatio": 0.5787234042553191
-        },
-        {
-          "rank": 6,
-          "username": "Devil",
-          "minesPlaced": 20109,
-          "playerRank": 27,
-          "kills": 48,
-          "deaths": 127,
-          "kdRatio": 0.3779527559055118
-        },
-        {
-          "rank": 7,
-          "username": "Angel",
-          "minesPlaced": 17841,
-          "playerRank": 27,
-          "kills": 166,
-          "deaths": 221,
-          "kdRatio": 0.751131221719457
-        },
-        {
-          "rank": 8,
-          "username": "ddd",
-          "minesPlaced": 5994,
-          "playerRank": 27,
-          "kills": 113,
-          "deaths": 83,
-          "kdRatio": 1.3614457831325302
-        },
-        {
-          "rank": 9,
-          "username": "After",
-          "minesPlaced": 5134,
-          "playerRank": 27,
-          "kills": 10,
-          "deaths": 17,
-          "kdRatio": 0.5882352941176471
-        },
-        {
-          "rank": 10,
-          "username": "Ghost",
-          "minesPlaced": 4446,
-          "playerRank": 27,
-          "kills": 3,
-          "deaths": 49,
-          "kdRatio": 0.061224489795918366
-        },
-        {
-          "rank": 11,
-          "username": "Lex",
-          "minesPlaced": 3931,
-          "playerRank": 27,
-          "kills": 3,
-          "deaths": 19,
-          "kdRatio": 0.15789473684210525
-        },
-        {
-          "rank": 12,
-          "username": "Nothing",
-          "minesPlaced": 2996,
-          "playerRank": 27,
-          "kills": 2,
-          "deaths": 11,
-          "kdRatio": 0.18181818181818182
-        },
-        {
-          "rank": 13,
-          "username": "Die",
-          "minesPlaced": 840,
-          "playerRank": 27,
-          "kills": 126,
-          "deaths": 108,
-          "kdRatio": 1.1666666666666667
-        },
-        {
-          "rank": 14,
-          "username": "Hi",
-          "minesPlaced": 147,
-          "playerRank": 27,
-          "kills": 0,
-          "deaths": 1,
-          "kdRatio": 0.0
-        },
-        {
-          "rank": 15,
-          "username": "Athena",
-          "minesPlaced": 9,
-          "playerRank": 27,
-          "kills": 0,
-          "deaths": 11,
-          "kdRatio": 0.0
-        },
-        {
-          "rank": 16,
-          "username": "Emin2010",
-          "minesPlaced": 2,
-          "playerRank": 27,
-          "kills": 0,
-          "deaths": 2,
-          "kdRatio": 0.0
-        }
-      ],
-      "weekStart": "2026-11-23",
-      "weekEnds": "2026-11-29",
-      "resetsAt": 1795996800000
+      "entries": [],
+      "weekStart": "2026-11-30",
+      "weekEnds": "2026-12-06",
+      "resetsAt": 1796601600000
     }
   }
 }
