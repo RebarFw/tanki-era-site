@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T14:36:34.586377+00:00",
+  "updatedAt": "2026-11-30T15:37:34.105614+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -44,7 +44,7 @@
         {
           "rank": 5,
           "username": "Owner",
-          "minesPlaced": 175735,
+          "minesPlaced": 176930,
           "playerRank": 27,
           "kills": 90,
           "deaths": 133,
@@ -434,6 +434,15 @@
         },
         {
           "rank": 5,
+          "username": "Owner",
+          "minesPlaced": 1195,
+          "playerRank": 27,
+          "kills": 90,
+          "deaths": 133,
+          "kdRatio": 0.6766917293233082
+        },
+        {
+          "rank": 6,
           "username": "Lukas",
           "minesPlaced": 897,
           "playerRank": 27,
