@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T09:34:34.162237+00:00",
+  "updatedAt": "2026-11-30T10:34:34.690986+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -8,7 +8,7 @@
         {
           "rank": 1,
           "username": "RebarFw",
-          "minesPlaced": 1482911,
+          "minesPlaced": 1546766,
           "playerRank": 31,
           "kills": 211,
           "deaths": 169,
@@ -47,8 +47,8 @@
           "minesPlaced": 153817,
           "playerRank": 31,
           "kills": 136,
-          "deaths": 237,
-          "kdRatio": 0.5738396624472574
+          "deaths": 245,
+          "kdRatio": 0.5551020408163265
         },
         {
           "rank": 6,
@@ -399,7 +399,7 @@
         {
           "rank": 1,
           "username": "RebarFw",
-          "minesPlaced": 34747,
+          "minesPlaced": 98602,
           "playerRank": 31,
           "kills": 211,
           "deaths": 169,
