@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T10:46:34.314705+00:00",
+  "updatedAt": "2026-12-01T11:46:34.810305+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -8,7 +8,7 @@
         {
           "rank": 1,
           "username": "RebarFw",
-          "minesPlaced": 1594743,
+          "minesPlaced": 1621384,
           "playerRank": 31,
           "kills": 215,
           "deaths": 212,
@@ -399,7 +399,7 @@
         {
           "rank": 1,
           "username": "RebarFw",
-          "minesPlaced": 146579,
+          "minesPlaced": 173220,
           "playerRank": 31,
           "kills": 215,
           "deaths": 212,
