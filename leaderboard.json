@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T11:46:34.810305+00:00",
+  "updatedAt": "2026-12-01T12:47:34.357750+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -8,11 +8,11 @@
         {
           "rank": 1,
           "username": "RebarFw",
-          "minesPlaced": 1621384,
+          "minesPlaced": 1757195,
           "playerRank": 31,
-          "kills": 215,
-          "deaths": 212,
-          "kdRatio": 1.0141509433962264
+          "kills": 217,
+          "deaths": 213,
+          "kdRatio": 1.0187793427230047
         },
         {
           "rank": 2,
@@ -34,21 +34,21 @@
         },
         {
           "rank": 4,
+          "username": "LoveSick",
+          "minesPlaced": 180295,
+          "playerRank": 31,
+          "kills": 158,
+          "deaths": 263,
+          "kdRatio": 0.6007604562737643
+        },
+        {
+          "rank": 5,
           "username": "Owner",
           "minesPlaced": 177770,
           "playerRank": 27,
           "kills": 90,
           "deaths": 133,
           "kdRatio": 0.6766917293233082
-        },
-        {
-          "rank": 5,
-          "username": "LoveSick",
-          "minesPlaced": 177232,
-          "playerRank": 31,
-          "kills": 158,
-          "deaths": 252,
-          "kdRatio": 0.626984126984127
         },
         {
           "rank": 6,
@@ -399,20 +399,20 @@
         {
           "rank": 1,
           "username": "RebarFw",
-          "minesPlaced": 173220,
+          "minesPlaced": 309038,
           "playerRank": 31,
-          "kills": 215,
-          "deaths": 212,
-          "kdRatio": 1.0141509433962264
+          "kills": 217,
+          "deaths": 213,
+          "kdRatio": 1.0187793427230047
         },
         {
           "rank": 2,
           "username": "LoveSick",
-          "minesPlaced": 23415,
+          "minesPlaced": 26478,
           "playerRank": 31,
           "kills": 158,
-          "deaths": 252,
-          "kdRatio": 0.626984126984127
+          "deaths": 263,
+          "kdRatio": 0.6007604562737643
         },
         {
           "rank": 3,
