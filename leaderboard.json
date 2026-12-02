@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T13:59:34.481858+00:00",
+  "updatedAt": "2026-12-02T14:59:35.628905+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -17,11 +17,11 @@
         {
           "rank": 2,
           "username": "Lukas",
-          "minesPlaced": 239832,
+          "minesPlaced": 240394,
           "playerRank": 27,
           "kills": 81,
-          "deaths": 104,
-          "kdRatio": 0.7788461538461539
+          "deaths": 105,
+          "kdRatio": 0.7714285714285715
         },
         {
           "rank": 3,
@@ -358,21 +358,21 @@
         },
         {
           "rank": 40,
+          "username": "Emin2010",
+          "minesPlaced": 50,
+          "playerRank": 27,
+          "kills": 5,
+          "deaths": 12,
+          "kdRatio": 0.4166666666666667
+        },
+        {
+          "rank": 41,
           "username": "test1",
           "minesPlaced": 5,
           "playerRank": 27,
           "kills": 0,
           "deaths": 0,
           "kdRatio": 0.0
-        },
-        {
-          "rank": 41,
-          "username": "Emin2010",
-          "minesPlaced": 3,
-          "playerRank": 27,
-          "kills": 1,
-          "deaths": 7,
-          "kdRatio": 0.14285714285714285
         },
         {
           "rank": 42,
@@ -408,11 +408,11 @@
         {
           "rank": 2,
           "username": "Lukas",
-          "minesPlaced": 58543,
+          "minesPlaced": 59105,
           "playerRank": 27,
           "kills": 81,
-          "deaths": 104,
-          "kdRatio": 0.7788461538461539
+          "deaths": 105,
+          "kdRatio": 0.7714285714285715
         },
         {
           "rank": 3,
@@ -479,21 +479,21 @@
         },
         {
           "rank": 10,
+          "username": "Emin2010",
+          "minesPlaced": 48,
+          "playerRank": 27,
+          "kills": 5,
+          "deaths": 12,
+          "kdRatio": 0.4166666666666667
+        },
+        {
+          "rank": 11,
           "username": "Athena",
           "minesPlaced": 8,
           "playerRank": 27,
           "kills": 0,
           "deaths": 35,
           "kdRatio": 0.0
-        },
-        {
-          "rank": 11,
-          "username": "Emin2010",
-          "minesPlaced": 1,
-          "playerRank": 27,
-          "kills": 1,
-          "deaths": 7,
-          "kdRatio": 0.14285714285714285
         }
       ],
       "weekStart": "2026-11-30",
