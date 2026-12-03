@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T22:14:35.057611+00:00",
+  "updatedAt": "2026-12-03T23:15:34.512090+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -304,6 +304,15 @@
         },
         {
           "rank": 34,
+          "username": "LIGHT-IN-THE-DARK",
+          "minesPlaced": 423,
+          "playerRank": 27,
+          "kills": 0,
+          "deaths": 2,
+          "kdRatio": 0.0
+        },
+        {
+          "rank": 35,
           "username": "King",
           "minesPlaced": 419,
           "playerRank": 27,
@@ -312,7 +321,7 @@
           "kdRatio": 0.0
         },
         {
-          "rank": 35,
+          "rank": 36,
           "username": "MateusA7X",
           "minesPlaced": 354,
           "playerRank": 27,
@@ -321,7 +330,7 @@
           "kdRatio": 0.25
         },
         {
-          "rank": 36,
+          "rank": 37,
           "username": "Dude",
           "minesPlaced": 169,
           "playerRank": 27,
@@ -330,7 +339,7 @@
           "kdRatio": 0.14285714285714285
         },
         {
-          "rank": 37,
+          "rank": 38,
           "username": "Hi",
           "minesPlaced": 147,
           "playerRank": 27,
@@ -339,7 +348,7 @@
           "kdRatio": 0.0
         },
         {
-          "rank": 38,
+          "rank": 39,
           "username": "Athena",
           "minesPlaced": 105,
           "playerRank": 27,
@@ -348,7 +357,7 @@
           "kdRatio": 0.0
         },
         {
-          "rank": 39,
+          "rank": 40,
           "username": "Foxic",
           "minesPlaced": 102,
           "playerRank": 27,
@@ -357,7 +366,7 @@
           "kdRatio": 0.10344827586206896
         },
         {
-          "rank": 40,
+          "rank": 41,
           "username": "IsraelGK-67.72",
           "minesPlaced": 97,
           "playerRank": 27,
@@ -366,7 +375,7 @@
           "kdRatio": 0.0
         },
         {
-          "rank": 41,
+          "rank": 42,
           "username": "Claude",
           "minesPlaced": 84,
           "playerRank": 31,
@@ -375,22 +384,13 @@
           "kdRatio": 0.0
         },
         {
-          "rank": 42,
+          "rank": 43,
           "username": "Emin2010",
           "minesPlaced": 52,
           "playerRank": 27,
           "kills": 20,
           "deaths": 49,
           "kdRatio": 0.40816326530612246
-        },
-        {
-          "rank": 43,
-          "username": "LIGHT-IN-THE-DARK",
-          "minesPlaced": 42,
-          "playerRank": 27,
-          "kills": 0,
-          "deaths": 2,
-          "kdRatio": 0.0
         },
         {
           "rank": 44,
@@ -533,21 +533,21 @@
         },
         {
           "rank": 13,
+          "username": "LIGHT-IN-THE-DARK",
+          "minesPlaced": 423,
+          "playerRank": 27,
+          "kills": 0,
+          "deaths": 2,
+          "kdRatio": 0.0
+        },
+        {
+          "rank": 14,
           "username": "Emin2010",
           "minesPlaced": 50,
           "playerRank": 27,
           "kills": 20,
           "deaths": 49,
           "kdRatio": 0.40816326530612246
-        },
-        {
-          "rank": 14,
-          "username": "LIGHT-IN-THE-DARK",
-          "minesPlaced": 42,
-          "playerRank": 27,
-          "kills": 0,
-          "deaths": 2,
-          "kdRatio": 0.0
         },
         {
           "rank": 15,
