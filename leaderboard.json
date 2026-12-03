@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T14:10:35.105611+00:00",
+  "updatedAt": "2026-12-03T15:11:34.597662+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -17,20 +17,20 @@
         {
           "rank": 2,
           "username": "Lukas",
-          "minesPlaced": 247277,
+          "minesPlaced": 280254,
           "playerRank": 27,
-          "kills": 81,
+          "kills": 89,
           "deaths": 107,
-          "kdRatio": 0.7570093457943925
+          "kdRatio": 0.8317757009345794
         },
         {
           "rank": 3,
           "username": "Love",
-          "minesPlaced": 236243,
+          "minesPlaced": 269419,
           "playerRank": 27,
-          "kills": 52,
-          "deaths": 52,
-          "kdRatio": 1.0
+          "kills": 58,
+          "deaths": 54,
+          "kdRatio": 1.0740740740740742
         },
         {
           "rank": 4,
@@ -115,6 +115,15 @@
         },
         {
           "rank": 13,
+          "username": "BMW",
+          "minesPlaced": 39041,
+          "playerRank": 27,
+          "kills": 1,
+          "deaths": 21,
+          "kdRatio": 0.047619047619047616
+        },
+        {
+          "rank": 14,
           "username": "Astra",
           "minesPlaced": 28576,
           "playerRank": 31,
@@ -123,7 +132,7 @@
           "kdRatio": 0.45348837209302323
         },
         {
-          "rank": 14,
+          "rank": 15,
           "username": "Tibo",
           "minesPlaced": 16646,
           "playerRank": 31,
@@ -132,7 +141,7 @@
           "kdRatio": 0.058823529411764705
         },
         {
-          "rank": 15,
+          "rank": 16,
           "username": "After",
           "minesPlaced": 14077,
           "playerRank": 27,
@@ -141,7 +150,7 @@
           "kdRatio": 0.5882352941176471
         },
         {
-          "rank": 16,
+          "rank": 17,
           "username": "Lord",
           "minesPlaced": 13747,
           "playerRank": 27,
@@ -150,22 +159,13 @@
           "kdRatio": 0.0
         },
         {
-          "rank": 17,
+          "rank": 18,
           "username": "000",
           "minesPlaced": 12615,
           "playerRank": 27,
           "kills": 23,
           "deaths": 29,
           "kdRatio": 0.7931034482758621
-        },
-        {
-          "rank": 18,
-          "username": "BMW",
-          "minesPlaced": 12397,
-          "playerRank": 27,
-          "kills": 0,
-          "deaths": 5,
-          "kdRatio": 0.0
         },
         {
           "rank": 19,
@@ -335,7 +335,7 @@
           "minesPlaced": 105,
           "playerRank": 27,
           "kills": 0,
-          "deaths": 35,
+          "deaths": 38,
           "kdRatio": 0.0
         },
         {
@@ -417,14 +417,23 @@
         {
           "rank": 2,
           "username": "Lukas",
-          "minesPlaced": 65988,
+          "minesPlaced": 98965,
           "playerRank": 27,
-          "kills": 81,
+          "kills": 89,
           "deaths": 107,
-          "kdRatio": 0.7570093457943925
+          "kdRatio": 0.8317757009345794
         },
         {
           "rank": 3,
+          "username": "Love",
+          "minesPlaced": 67604,
+          "playerRank": 27,
+          "kills": 58,
+          "deaths": 54,
+          "kdRatio": 1.0740740740740742
+        },
+        {
+          "rank": 4,
           "username": "LoveSick",
           "minesPlaced": 47734,
           "playerRank": 31,
@@ -433,7 +442,16 @@
           "kdRatio": 0.6607773851590106
         },
         {
-          "rank": 4,
+          "rank": 5,
+          "username": "BMW",
+          "minesPlaced": 39041,
+          "playerRank": 27,
+          "kills": 1,
+          "deaths": 21,
+          "kdRatio": 0.047619047619047616
+        },
+        {
+          "rank": 6,
           "username": "Y.9",
           "minesPlaced": 35911,
           "playerRank": 27,
@@ -442,16 +460,7 @@
           "kdRatio": 0.2413793103448276
         },
         {
-          "rank": 5,
-          "username": "Love",
-          "minesPlaced": 34428,
-          "playerRank": 27,
-          "kills": 52,
-          "deaths": 52,
-          "kdRatio": 1.0
-        },
-        {
-          "rank": 6,
+          "rank": 7,
           "username": "Sexy",
           "minesPlaced": 19253,
           "playerRank": 48,
@@ -460,22 +469,13 @@
           "kdRatio": 0.9693877551020408
         },
         {
-          "rank": 7,
+          "rank": 8,
           "username": "Devil",
           "minesPlaced": 19095,
           "playerRank": 27,
           "kills": 49,
           "deaths": 138,
           "kdRatio": 0.35507246376811596
-        },
-        {
-          "rank": 8,
-          "username": "BMW",
-          "minesPlaced": 12398,
-          "playerRank": 27,
-          "kills": 0,
-          "deaths": 5,
-          "kdRatio": 0.0
         },
         {
           "rank": 9,
@@ -519,7 +519,7 @@
           "minesPlaced": 8,
           "playerRank": 27,
           "kills": 0,
-          "deaths": 35,
+          "deaths": 38,
           "kdRatio": 0.0
         }
       ],
