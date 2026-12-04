@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T06:18:34.936070+00:00",
+  "updatedAt": "2026-12-04T07:19:34.401417+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -182,8 +182,8 @@
           "minesPlaced": 9778,
           "playerRank": 27,
           "kills": 11,
-          "deaths": 33,
-          "kdRatio": 0.3333333333333333
+          "deaths": 34,
+          "kdRatio": 0.3235294117647059
         },
         {
           "rank": 21,
@@ -242,11 +242,11 @@
         {
           "rank": 27,
           "username": "Lex",
-          "minesPlaced": 5666,
+          "minesPlaced": 5673,
           "playerRank": 27,
-          "kills": 4,
-          "deaths": 20,
-          "kdRatio": 0.2
+          "kills": 5,
+          "deaths": 22,
+          "kdRatio": 0.22727272727272727
         },
         {
           "rank": 28,
@@ -557,6 +557,15 @@
           "kills": 0,
           "deaths": 38,
           "kdRatio": 0.0
+        },
+        {
+          "rank": 16,
+          "username": "Lex",
+          "minesPlaced": 7,
+          "playerRank": 27,
+          "kills": 5,
+          "deaths": 22,
+          "kdRatio": 0.22727272727272727
         }
       ],
       "weekStart": "2026-11-30",
