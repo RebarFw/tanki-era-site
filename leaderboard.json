@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T09:20:34.338753+00:00",
+  "updatedAt": "2026-12-04T10:20:34.820412+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -286,6 +286,15 @@
         },
         {
           "rank": 32,
+          "username": "LIGHT-IN-THE-DARK",
+          "minesPlaced": 2705,
+          "playerRank": 27,
+          "kills": 1,
+          "deaths": 4,
+          "kdRatio": 0.25
+        },
+        {
+          "rank": 33,
           "username": "Satin",
           "minesPlaced": 1182,
           "playerRank": 27,
@@ -294,22 +303,13 @@
           "kdRatio": 0.0
         },
         {
-          "rank": 33,
+          "rank": 34,
           "username": "Nova",
           "minesPlaced": 968,
           "playerRank": 27,
           "kills": 26,
           "deaths": 15,
           "kdRatio": 1.7333333333333334
-        },
-        {
-          "rank": 34,
-          "username": "LIGHT-IN-THE-DARK",
-          "minesPlaced": 445,
-          "playerRank": 27,
-          "kills": 1,
-          "deaths": 3,
-          "kdRatio": 0.3333333333333333
         },
         {
           "rank": 35,
@@ -524,21 +524,21 @@
         },
         {
           "rank": 12,
+          "username": "LIGHT-IN-THE-DARK",
+          "minesPlaced": 2705,
+          "playerRank": 27,
+          "kills": 1,
+          "deaths": 4,
+          "kdRatio": 0.25
+        },
+        {
+          "rank": 13,
           "username": "Owner",
           "minesPlaced": 2035,
           "playerRank": 27,
           "kills": 90,
           "deaths": 133,
           "kdRatio": 0.6766917293233082
-        },
-        {
-          "rank": 13,
-          "username": "LIGHT-IN-THE-DARK",
-          "minesPlaced": 445,
-          "playerRank": 27,
-          "kills": 1,
-          "deaths": 3,
-          "kdRatio": 0.3333333333333333
         },
         {
           "rank": 14,
