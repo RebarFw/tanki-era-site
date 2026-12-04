@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T11:21:34.420264+00:00",
+  "updatedAt": "2026-12-04T12:21:34.918581+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -8,11 +8,11 @@
         {
           "rank": 1,
           "username": "RebarFw",
-          "minesPlaced": 1969631,
+          "minesPlaced": 1989327,
           "playerRank": 31,
-          "kills": 247,
-          "deaths": 254,
-          "kdRatio": 0.9724409448818898
+          "kills": 266,
+          "deaths": 285,
+          "kdRatio": 0.9333333333333333
         },
         {
           "rank": 2,
@@ -35,7 +35,7 @@
         {
           "rank": 4,
           "username": "LoveSick",
-          "minesPlaced": 223324,
+          "minesPlaced": 228400,
           "playerRank": 31,
           "kills": 190,
           "deaths": 301,
@@ -124,6 +124,15 @@
         },
         {
           "rank": 14,
+          "username": "LIGHT-IN-THE-DARK",
+          "minesPlaced": 33005,
+          "playerRank": 27,
+          "kills": 26,
+          "deaths": 38,
+          "kdRatio": 0.6842105263157895
+        },
+        {
+          "rank": 15,
           "username": "Astra",
           "minesPlaced": 28576,
           "playerRank": 31,
@@ -132,7 +141,7 @@
           "kdRatio": 0.45348837209302323
         },
         {
-          "rank": 15,
+          "rank": 16,
           "username": "Tibo",
           "minesPlaced": 16646,
           "playerRank": 31,
@@ -141,7 +150,7 @@
           "kdRatio": 0.058823529411764705
         },
         {
-          "rank": 16,
+          "rank": 17,
           "username": "After",
           "minesPlaced": 14077,
           "playerRank": 27,
@@ -150,7 +159,7 @@
           "kdRatio": 0.5882352941176471
         },
         {
-          "rank": 17,
+          "rank": 18,
           "username": "Lord",
           "minesPlaced": 13747,
           "playerRank": 27,
@@ -159,7 +168,7 @@
           "kdRatio": 0.0
         },
         {
-          "rank": 18,
+          "rank": 19,
           "username": "000",
           "minesPlaced": 12615,
           "playerRank": 27,
@@ -168,22 +177,13 @@
           "kdRatio": 0.7931034482758621
         },
         {
-          "rank": 19,
+          "rank": 20,
           "username": "Thuggin",
           "minesPlaced": 11647,
           "playerRank": 27,
           "kills": 3,
           "deaths": 47,
           "kdRatio": 0.06382978723404255
-        },
-        {
-          "rank": 20,
-          "username": "LIGHT-IN-THE-DARK",
-          "minesPlaced": 10136,
-          "playerRank": 27,
-          "kills": 2,
-          "deaths": 15,
-          "kdRatio": 0.13333333333333333
         },
         {
           "rank": 21,
@@ -426,11 +426,11 @@
         {
           "rank": 1,
           "username": "RebarFw",
-          "minesPlaced": 521467,
+          "minesPlaced": 541163,
           "playerRank": 31,
-          "kills": 247,
-          "deaths": 254,
-          "kdRatio": 0.9724409448818898
+          "kills": 266,
+          "deaths": 285,
+          "kdRatio": 0.9333333333333333
         },
         {
           "rank": 2,
@@ -453,7 +453,7 @@
         {
           "rank": 4,
           "username": "LoveSick",
-          "minesPlaced": 69507,
+          "minesPlaced": 74583,
           "playerRank": 31,
           "kills": 190,
           "deaths": 301,
@@ -479,6 +479,15 @@
         },
         {
           "rank": 7,
+          "username": "LIGHT-IN-THE-DARK",
+          "minesPlaced": 33005,
+          "playerRank": 27,
+          "kills": 26,
+          "deaths": 38,
+          "kdRatio": 0.6842105263157895
+        },
+        {
+          "rank": 8,
           "username": "Sexy",
           "minesPlaced": 19253,
           "playerRank": 48,
@@ -487,22 +496,13 @@
           "kdRatio": 0.9693877551020408
         },
         {
-          "rank": 8,
+          "rank": 9,
           "username": "Devil",
           "minesPlaced": 19095,
           "playerRank": 27,
           "kills": 49,
           "deaths": 138,
           "kdRatio": 0.35507246376811596
-        },
-        {
-          "rank": 9,
-          "username": "LIGHT-IN-THE-DARK",
-          "minesPlaced": 10136,
-          "playerRank": 27,
-          "kills": 2,
-          "deaths": 15,
-          "kdRatio": 0.13333333333333333
         },
         {
           "rank": 10,
