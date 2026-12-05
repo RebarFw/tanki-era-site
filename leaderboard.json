@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T12:21:31.530+00:00",
+  "updatedAt": "2026-12-05T13:00:03.617+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -17,11 +17,11 @@
         {
           "username": "Love",
           "rank": 2,
-          "minesPlaced": 314366,
+          "minesPlaced": 319515,
           "playerRank": 27,
-          "kills": 59,
+          "kills": 61,
           "deaths": 59,
-          "kdRatio": 1.0
+          "kdRatio": 1.0338983050847457
         },
         {
           "username": "Lukas",
@@ -35,7 +35,7 @@
         {
           "username": "LoveSick",
           "rank": 4,
-          "minesPlaced": 239914,
+          "minesPlaced": 240822,
           "playerRank": 31,
           "kills": 192,
           "deaths": 302,
@@ -89,11 +89,11 @@
         {
           "username": "BMW",
           "rank": 10,
-          "minesPlaced": 66040,
+          "minesPlaced": 72522,
           "playerRank": 27,
           "kills": 2,
-          "deaths": 29,
-          "kdRatio": 0.06896551724137931
+          "deaths": 33,
+          "kdRatio": 0.06060606060606061
         },
         {
           "username": "Monkey",
@@ -433,8 +433,17 @@
           "kdRatio": 0.8996655518394648
         },
         {
-          "username": "Lukas",
+          "username": "Love",
           "rank": 2,
+          "minesPlaced": 117700,
+          "playerRank": 27,
+          "kills": 61,
+          "deaths": 59,
+          "kdRatio": 1.0338983050847457
+        },
+        {
+          "username": "Lukas",
+          "rank": 3,
           "minesPlaced": 117071,
           "playerRank": 27,
           "kills": 92,
@@ -442,18 +451,9 @@
           "kdRatio": 0.8598130841121495
         },
         {
-          "username": "Love",
-          "rank": 3,
-          "minesPlaced": 112551,
-          "playerRank": 27,
-          "kills": 59,
-          "deaths": 59,
-          "kdRatio": 1.0
-        },
-        {
           "username": "LoveSick",
           "rank": 4,
-          "minesPlaced": 86097,
+          "minesPlaced": 87005,
           "playerRank": 31,
           "kills": 192,
           "deaths": 302,
@@ -462,11 +462,11 @@
         {
           "username": "BMW",
           "rank": 5,
-          "minesPlaced": 66040,
+          "minesPlaced": 72522,
           "playerRank": 27,
           "kills": 2,
-          "deaths": 29,
-          "kdRatio": 0.06896551724137931
+          "deaths": 33,
+          "kdRatio": 0.06060606060606061
         },
         {
           "username": "LIGHT-IN-THE-DARK",
