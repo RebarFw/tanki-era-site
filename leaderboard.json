@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T18:00:06.451+00:00",
+  "updatedAt": "2026-12-06T19:00:06.514+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -125,11 +125,11 @@
         {
           "username": "King",
           "rank": 14,
-          "minesPlaced": 32601,
+          "minesPlaced": 34195,
           "playerRank": 27,
           "kills": 29,
-          "deaths": 61,
-          "kdRatio": 0.47540983606557374
+          "deaths": 62,
+          "kdRatio": 0.46774193548387094
         },
         {
           "username": "Cry",
@@ -496,22 +496,22 @@
           "kdRatio": 0.2413793103448276
         },
         {
-          "username": "Cry",
+          "username": "King",
           "rank": 7,
+          "minesPlaced": 33776,
+          "playerRank": 27,
+          "kills": 29,
+          "deaths": 62,
+          "kdRatio": 0.46774193548387094
+        },
+        {
+          "username": "Cry",
+          "rank": 8,
           "minesPlaced": 32462,
           "playerRank": 27,
           "kills": 2,
           "deaths": 6,
           "kdRatio": 0.3333333333333333
-        },
-        {
-          "username": "King",
-          "rank": 8,
-          "minesPlaced": 32182,
-          "playerRank": 27,
-          "kills": 29,
-          "deaths": 61,
-          "kdRatio": 0.47540983606557374
         },
         {
           "username": "StxComp",
