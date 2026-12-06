@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T12:00:03.321+00:00",
+  "updatedAt": "2026-12-06T13:00:00.813+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -8,11 +8,11 @@
         {
           "username": "Love",
           "rank": 1,
-          "minesPlaced": 423469,
+          "minesPlaced": 426408,
           "playerRank": 27,
-          "kills": 116,
-          "deaths": 109,
-          "kdRatio": 1.0642201834862386
+          "kills": 119,
+          "deaths": 115,
+          "kdRatio": 1.0347826086956522
         },
         {
           "username": "Lukas",
@@ -123,8 +123,17 @@
           "kdRatio": 1.1666666666666667
         },
         {
-          "username": "Astra",
+          "username": "Cry",
           "rank": 14,
+          "minesPlaced": 32462,
+          "playerRank": 27,
+          "kills": 2,
+          "deaths": 6,
+          "kdRatio": 0.3333333333333333
+        },
+        {
+          "username": "Astra",
+          "rank": 15,
           "minesPlaced": 28576,
           "playerRank": 31,
           "kills": 39,
@@ -133,21 +142,12 @@
         },
         {
           "username": "StxComp",
-          "rank": 15,
+          "rank": 16,
           "minesPlaced": 27273,
           "playerRank": 27,
           "kills": 5,
           "deaths": 37,
           "kdRatio": 0.13513513513513514
-        },
-        {
-          "username": "Cry",
-          "rank": 16,
-          "minesPlaced": 26486,
-          "playerRank": 27,
-          "kills": 0,
-          "deaths": 3,
-          "kdRatio": 0.0
         },
         {
           "username": "Petrika",
@@ -168,22 +168,22 @@
           "kdRatio": 0.058823529411764705
         },
         {
-          "username": "After",
+          "username": "King",
           "rank": 19,
+          "minesPlaced": 15687,
+          "playerRank": 27,
+          "kills": 17,
+          "deaths": 23,
+          "kdRatio": 0.7391304347826086
+        },
+        {
+          "username": "After",
+          "rank": 20,
           "minesPlaced": 14404,
           "playerRank": 27,
           "kills": 10,
           "deaths": 17,
           "kdRatio": 0.5882352941176471
-        },
-        {
-          "username": "King",
-          "rank": 20,
-          "minesPlaced": 14196,
-          "playerRank": 27,
-          "kills": 15,
-          "deaths": 21,
-          "kdRatio": 0.7142857142857143
         },
         {
           "username": "Lord",
@@ -435,11 +435,11 @@
         {
           "username": "Love",
           "rank": 1,
-          "minesPlaced": 221654,
+          "minesPlaced": 224593,
           "playerRank": 27,
-          "kills": 116,
-          "deaths": 109,
-          "kdRatio": 1.0642201834862386
+          "kills": 119,
+          "deaths": 115,
+          "kdRatio": 1.0347826086956522
         },
         {
           "username": "Lukas",
@@ -487,22 +487,22 @@
           "kdRatio": 0.2413793103448276
         },
         {
-          "username": "StxComp",
+          "username": "Cry",
           "rank": 7,
+          "minesPlaced": 32462,
+          "playerRank": 27,
+          "kills": 2,
+          "deaths": 6,
+          "kdRatio": 0.3333333333333333
+        },
+        {
+          "username": "StxComp",
+          "rank": 8,
           "minesPlaced": 27273,
           "playerRank": 27,
           "kills": 5,
           "deaths": 37,
           "kdRatio": 0.13513513513513514
-        },
-        {
-          "username": "Cry",
-          "rank": 8,
-          "minesPlaced": 26486,
-          "playerRank": 27,
-          "kills": 0,
-          "deaths": 3,
-          "kdRatio": 0.0
         },
         {
           "username": "Petrika",
@@ -543,11 +543,11 @@
         {
           "username": "King",
           "rank": 13,
-          "minesPlaced": 13777,
+          "minesPlaced": 15268,
           "playerRank": 27,
-          "kills": 15,
-          "deaths": 21,
-          "kdRatio": 0.7142857142857143
+          "kills": 17,
+          "deaths": 23,
+          "kdRatio": 0.7391304347826086
         },
         {
           "username": "Angel",
