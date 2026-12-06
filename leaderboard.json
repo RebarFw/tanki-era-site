@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T11:00:00.701+00:00",
+  "updatedAt": "2026-12-06T12:00:03.321+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -141,22 +141,22 @@
           "kdRatio": 0.13513513513513514
         },
         {
-          "username": "Petrika",
+          "username": "Cry",
           "rank": 16,
+          "minesPlaced": 26486,
+          "playerRank": 27,
+          "kills": 0,
+          "deaths": 3,
+          "kdRatio": 0.0
+        },
+        {
+          "username": "Petrika",
+          "rank": 17,
           "minesPlaced": 26380,
           "playerRank": 27,
           "kills": 22,
           "deaths": 39,
           "kdRatio": 0.5641025641025641
-        },
-        {
-          "username": "Cry",
-          "rank": 17,
-          "minesPlaced": 21546,
-          "playerRank": 27,
-          "kills": 0,
-          "deaths": 3,
-          "kdRatio": 0.0
         },
         {
           "username": "Tibo",
@@ -496,8 +496,17 @@
           "kdRatio": 0.13513513513513514
         },
         {
-          "username": "Petrika",
+          "username": "Cry",
           "rank": 8,
+          "minesPlaced": 26486,
+          "playerRank": 27,
+          "kills": 0,
+          "deaths": 3,
+          "kdRatio": 0.0
+        },
+        {
+          "username": "Petrika",
+          "rank": 9,
           "minesPlaced": 26380,
           "playerRank": 27,
           "kills": 22,
@@ -506,21 +515,12 @@
         },
         {
           "username": "Owner",
-          "rank": 9,
+          "rank": 10,
           "minesPlaced": 24544,
           "playerRank": 27,
           "kills": 106,
           "deaths": 145,
           "kdRatio": 0.7310344827586207
-        },
-        {
-          "username": "Cry",
-          "rank": 10,
-          "minesPlaced": 21546,
-          "playerRank": 27,
-          "kills": 0,
-          "deaths": 3,
-          "kdRatio": 0.0
         },
         {
           "username": "Sexy",
