@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T15:00:01.248+00:00",
+  "updatedAt": "2026-12-06T16:00:00.577+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
       "entries": [
         {
-          "username": "CR7",
+          "username": "GOAT",
           "rank": 1,
-          "minesPlaced": 461090,
+          "minesPlaced": 472157,
           "playerRank": 27,
-          "kills": 157,
+          "kills": 160,
           "deaths": 137,
-          "kdRatio": 1.145985401459854
+          "kdRatio": 1.167883211678832
         },
         {
           "username": "Lukas",
@@ -35,7 +35,7 @@
         {
           "username": "Owner",
           "rank": 4,
-          "minesPlaced": 200279,
+          "minesPlaced": 200579,
           "playerRank": 27,
           "kills": 106,
           "deaths": 145,
@@ -186,8 +186,17 @@
           "kdRatio": 0.5882352941176471
         },
         {
-          "username": "Lord",
+          "username": "Haryo",
           "rank": 21,
+          "minesPlaced": 14285,
+          "playerRank": 27,
+          "kills": 4,
+          "deaths": 14,
+          "kdRatio": 0.2857142857142857
+        },
+        {
+          "username": "Lord",
+          "rank": 22,
           "minesPlaced": 13747,
           "playerRank": 27,
           "kills": 0,
@@ -196,7 +205,7 @@
         },
         {
           "username": "000",
-          "rank": 22,
+          "rank": 23,
           "minesPlaced": 12615,
           "playerRank": 27,
           "kills": 23,
@@ -205,7 +214,7 @@
         },
         {
           "username": "Lex",
-          "rank": 23,
+          "rank": 24,
           "minesPlaced": 12165,
           "playerRank": 27,
           "kills": 18,
@@ -214,21 +223,12 @@
         },
         {
           "username": "Thuggin",
-          "rank": 24,
+          "rank": 25,
           "minesPlaced": 11647,
           "playerRank": 27,
           "kills": 3,
           "deaths": 47,
           "kdRatio": 0.06382978723404255
-        },
-        {
-          "username": "Haryo",
-          "rank": 25,
-          "minesPlaced": 9976,
-          "playerRank": 27,
-          "kills": 4,
-          "deaths": 11,
-          "kdRatio": 0.36363636363636365
         },
         {
           "username": "Daddy",
@@ -442,13 +442,13 @@
     "weekly": {
       "entries": [
         {
-          "username": "CR7",
+          "username": "GOAT",
           "rank": 1,
-          "minesPlaced": 259275,
+          "minesPlaced": 270342,
           "playerRank": 27,
-          "kills": 157,
+          "kills": 160,
           "deaths": 137,
-          "kdRatio": 1.145985401459854
+          "kdRatio": 1.167883211678832
         },
         {
           "username": "Lukas",
@@ -534,7 +534,7 @@
         {
           "username": "Owner",
           "rank": 11,
-          "minesPlaced": 24544,
+          "minesPlaced": 24844,
           "playerRank": 27,
           "kills": 106,
           "deaths": 145,
@@ -561,11 +561,11 @@
         {
           "username": "Haryo",
           "rank": 14,
-          "minesPlaced": 9977,
+          "minesPlaced": 14285,
           "playerRank": 27,
           "kills": 4,
-          "deaths": 11,
-          "kdRatio": 0.36363636363636365
+          "deaths": 14,
+          "kdRatio": 0.2857142857142857
         },
         {
           "username": "Angel",
