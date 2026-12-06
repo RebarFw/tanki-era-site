@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T14:00:04.105+00:00",
+  "updatedAt": "2026-12-06T15:00:01.248+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
       "entries": [
         {
-          "username": "Love",
+          "username": "CR7",
           "rank": 1,
-          "minesPlaced": 448784,
+          "minesPlaced": 461090,
           "playerRank": 27,
-          "kills": 147,
-          "deaths": 132,
-          "kdRatio": 1.1136363636363635
+          "kills": 157,
+          "deaths": 137,
+          "kdRatio": 1.145985401459854
         },
         {
           "username": "Lukas",
@@ -222,8 +222,17 @@
           "kdRatio": 0.06382978723404255
         },
         {
-          "username": "Daddy",
+          "username": "Haryo",
           "rank": 25,
+          "minesPlaced": 9976,
+          "playerRank": 27,
+          "kills": 4,
+          "deaths": 11,
+          "kdRatio": 0.36363636363636365
+        },
+        {
+          "username": "Daddy",
+          "rank": 26,
           "minesPlaced": 9778,
           "playerRank": 27,
           "kills": 11,
@@ -232,7 +241,7 @@
         },
         {
           "username": "hhh",
-          "rank": 26,
+          "rank": 27,
           "minesPlaced": 8978,
           "playerRank": 27,
           "kills": 1,
@@ -241,7 +250,7 @@
         },
         {
           "username": "Ghost",
-          "rank": 27,
+          "rank": 28,
           "minesPlaced": 8580,
           "playerRank": 27,
           "kills": 3,
@@ -250,7 +259,7 @@
         },
         {
           "username": "Damon",
-          "rank": 28,
+          "rank": 29,
           "minesPlaced": 6455,
           "playerRank": 27,
           "kills": 6,
@@ -259,7 +268,7 @@
         },
         {
           "username": "Sol6.1",
-          "rank": 29,
+          "rank": 30,
           "minesPlaced": 6118,
           "playerRank": 31,
           "kills": 52,
@@ -268,7 +277,7 @@
         },
         {
           "username": "999",
-          "rank": 30,
+          "rank": 31,
           "minesPlaced": 6059,
           "playerRank": 27,
           "kills": 8,
@@ -277,7 +286,7 @@
         },
         {
           "username": "aaa",
-          "rank": 31,
+          "rank": 32,
           "minesPlaced": 5214,
           "playerRank": 27,
           "kills": 11,
@@ -286,7 +295,7 @@
         },
         {
           "username": "marble",
-          "rank": 32,
+          "rank": 33,
           "minesPlaced": 4749,
           "playerRank": 27,
           "kills": 4,
@@ -295,7 +304,7 @@
         },
         {
           "username": "M0riArtI",
-          "rank": 33,
+          "rank": 34,
           "minesPlaced": 3245,
           "playerRank": 27,
           "kills": 9,
@@ -304,7 +313,7 @@
         },
         {
           "username": "Nothing",
-          "rank": 34,
+          "rank": 35,
           "minesPlaced": 2996,
           "playerRank": 27,
           "kills": 2,
@@ -313,7 +322,7 @@
         },
         {
           "username": "Satin",
-          "rank": 35,
+          "rank": 36,
           "minesPlaced": 1182,
           "playerRank": 27,
           "kills": 0,
@@ -322,7 +331,7 @@
         },
         {
           "username": "Nova",
-          "rank": 36,
+          "rank": 37,
           "minesPlaced": 968,
           "playerRank": 27,
           "kills": 26,
@@ -331,7 +340,7 @@
         },
         {
           "username": "MateusA7X",
-          "rank": 37,
+          "rank": 38,
           "minesPlaced": 354,
           "playerRank": 27,
           "kills": 10,
@@ -340,7 +349,7 @@
         },
         {
           "username": "Dude",
-          "rank": 38,
+          "rank": 39,
           "minesPlaced": 169,
           "playerRank": 27,
           "kills": 1,
@@ -349,7 +358,7 @@
         },
         {
           "username": "Hi",
-          "rank": 39,
+          "rank": 40,
           "minesPlaced": 147,
           "playerRank": 27,
           "kills": 0,
@@ -358,7 +367,7 @@
         },
         {
           "username": "Emin2010",
-          "rank": 40,
+          "rank": 41,
           "minesPlaced": 112,
           "playerRank": 27,
           "kills": 22,
@@ -367,7 +376,7 @@
         },
         {
           "username": "Athena",
-          "rank": 41,
+          "rank": 42,
           "minesPlaced": 105,
           "playerRank": 27,
           "kills": 0,
@@ -376,7 +385,7 @@
         },
         {
           "username": "Foxic",
-          "rank": 42,
+          "rank": 43,
           "minesPlaced": 102,
           "playerRank": 27,
           "kills": 3,
@@ -385,7 +394,7 @@
         },
         {
           "username": "IsraelGK-67.72",
-          "rank": 43,
+          "rank": 44,
           "minesPlaced": 97,
           "playerRank": 27,
           "kills": 0,
@@ -394,7 +403,7 @@
         },
         {
           "username": "Claude",
-          "rank": 44,
+          "rank": 45,
           "minesPlaced": 84,
           "playerRank": 31,
           "kills": 0,
@@ -403,7 +412,7 @@
         },
         {
           "username": "test1",
-          "rank": 45,
+          "rank": 46,
           "minesPlaced": 5,
           "playerRank": 27,
           "kills": 0,
@@ -412,7 +421,7 @@
         },
         {
           "username": "123",
-          "rank": 46,
+          "rank": 47,
           "minesPlaced": 1,
           "playerRank": 27,
           "kills": 0,
@@ -421,7 +430,7 @@
         },
         {
           "username": "Creative",
-          "rank": 47,
+          "rank": 48,
           "minesPlaced": 1,
           "playerRank": 27,
           "kills": 6,
@@ -433,13 +442,13 @@
     "weekly": {
       "entries": [
         {
-          "username": "Love",
+          "username": "CR7",
           "rank": 1,
-          "minesPlaced": 246969,
+          "minesPlaced": 259275,
           "playerRank": 27,
-          "kills": 147,
-          "deaths": 132,
-          "kdRatio": 1.1136363636363635
+          "kills": 157,
+          "deaths": 137,
+          "kdRatio": 1.145985401459854
         },
         {
           "username": "Lukas",
@@ -550,8 +559,17 @@
           "kdRatio": 0.35507246376811596
         },
         {
-          "username": "Angel",
+          "username": "Haryo",
           "rank": 14,
+          "minesPlaced": 9977,
+          "playerRank": 27,
+          "kills": 4,
+          "deaths": 11,
+          "kdRatio": 0.36363636363636365
+        },
+        {
+          "username": "Angel",
+          "rank": 15,
           "minesPlaced": 7901,
           "playerRank": 27,
           "kills": 167,
@@ -560,7 +578,7 @@
         },
         {
           "username": "Lex",
-          "rank": 15,
+          "rank": 16,
           "minesPlaced": 6499,
           "playerRank": 27,
           "kills": 18,
@@ -569,7 +587,7 @@
         },
         {
           "username": "Ghost",
-          "rank": 16,
+          "rank": 17,
           "minesPlaced": 4134,
           "playerRank": 27,
           "kills": 3,
@@ -578,7 +596,7 @@
         },
         {
           "username": "After",
-          "rank": 17,
+          "rank": 18,
           "minesPlaced": 327,
           "playerRank": 27,
           "kills": 10,
@@ -587,7 +605,7 @@
         },
         {
           "username": "Emin2010",
-          "rank": 18,
+          "rank": 19,
           "minesPlaced": 110,
           "playerRank": 27,
           "kills": 22,
@@ -596,7 +614,7 @@
         },
         {
           "username": "Athena",
-          "rank": 19,
+          "rank": 20,
           "minesPlaced": 8,
           "playerRank": 27,
           "kills": 0,
