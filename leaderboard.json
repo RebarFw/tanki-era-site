@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T19:00:06.514+00:00",
+  "updatedAt": "2026-12-06T20:00:02.661+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -150,22 +150,22 @@
           "kdRatio": 0.45348837209302323
         },
         {
-          "username": "StxComp",
+          "username": "Petrika",
           "rank": 17,
+          "minesPlaced": 27726,
+          "playerRank": 27,
+          "kills": 22,
+          "deaths": 39,
+          "kdRatio": 0.5641025641025641
+        },
+        {
+          "username": "StxComp",
+          "rank": 18,
           "minesPlaced": 27273,
           "playerRank": 27,
           "kills": 5,
           "deaths": 37,
           "kdRatio": 0.13513513513513514
-        },
-        {
-          "username": "Petrika",
-          "rank": 18,
-          "minesPlaced": 26380,
-          "playerRank": 27,
-          "kills": 22,
-          "deaths": 39,
-          "kdRatio": 0.5641025641025641
         },
         {
           "username": "Tibo",
@@ -514,22 +514,22 @@
           "kdRatio": 0.3333333333333333
         },
         {
-          "username": "StxComp",
+          "username": "Petrika",
           "rank": 9,
+          "minesPlaced": 27726,
+          "playerRank": 27,
+          "kills": 22,
+          "deaths": 39,
+          "kdRatio": 0.5641025641025641
+        },
+        {
+          "username": "StxComp",
+          "rank": 10,
           "minesPlaced": 27273,
           "playerRank": 27,
           "kills": 5,
           "deaths": 37,
           "kdRatio": 0.13513513513513514
-        },
-        {
-          "username": "Petrika",
-          "rank": 10,
-          "minesPlaced": 26380,
-          "playerRank": 27,
-          "kills": 22,
-          "deaths": 39,
-          "kdRatio": 0.5641025641025641
         },
         {
           "username": "Owner",
