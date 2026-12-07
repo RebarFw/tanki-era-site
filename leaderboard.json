@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T13:00:02.419+00:00",
+  "updatedAt": "2026-12-07T14:00:05.086+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -8,7 +8,7 @@
         {
           "username": "GOAT",
           "rank": 1,
-          "minesPlaced": 472157,
+          "minesPlaced": 478877,
           "playerRank": 27,
           "kills": 160,
           "deaths": 137,
@@ -62,7 +62,7 @@
         {
           "username": "BMW",
           "rank": 7,
-          "minesPlaced": 108605,
+          "minesPlaced": 111884,
           "playerRank": 27,
           "kills": 2,
           "deaths": 34,
@@ -444,11 +444,20 @@
         {
           "username": "BMW",
           "rank": 1,
-          "minesPlaced": 27760,
+          "minesPlaced": 31039,
           "playerRank": 27,
           "kills": 2,
           "deaths": 34,
           "kdRatio": 0.058823529411764705
+        },
+        {
+          "username": "GOAT",
+          "rank": 2,
+          "minesPlaced": 6720,
+          "playerRank": 27,
+          "kills": 160,
+          "deaths": 137,
+          "kdRatio": 1.167883211678832
         }
       ],
       "weekStart": "2026-12-07",
