@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T12:00:07.166+00:00",
+  "updatedAt": "2026-12-07T13:00:02.419+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -60,22 +60,22 @@
           "kdRatio": 0.46511627906976744
         },
         {
-          "username": "Sexy",
+          "username": "BMW",
           "rank": 7,
+          "minesPlaced": 108605,
+          "playerRank": 27,
+          "kills": 2,
+          "deaths": 34,
+          "kdRatio": 0.058823529411764705
+        },
+        {
+          "username": "Sexy",
+          "rank": 8,
           "minesPlaced": 84351,
           "playerRank": 48,
           "kills": 95,
           "deaths": 98,
           "kdRatio": 0.9693877551020408
-        },
-        {
-          "username": "BMW",
-          "rank": 8,
-          "minesPlaced": 80845,
-          "playerRank": 27,
-          "kills": 2,
-          "deaths": 34,
-          "kdRatio": 0.058823529411764705
         },
         {
           "username": "ddd",
@@ -440,7 +440,17 @@
       ]
     },
     "weekly": {
-      "entries": [],
+      "entries": [
+        {
+          "username": "BMW",
+          "rank": 1,
+          "minesPlaced": 27760,
+          "playerRank": 27,
+          "kills": 2,
+          "deaths": 34,
+          "kdRatio": 0.058823529411764705
+        }
+      ],
       "weekStart": "2026-12-07",
       "weekEnds": "2026-12-13",
       "resetsAt": 1797206400000
