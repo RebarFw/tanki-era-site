@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T12:00:01.595+00:00",
+  "updatedAt": "2026-12-08T13:00:04.328+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -42,8 +42,17 @@
           "kdRatio": 0.7310344827586207
         },
         {
-          "username": "Angel",
+          "username": "BMW",
           "rank": 5,
+          "minesPlaced": 143464,
+          "playerRank": 27,
+          "kills": 2,
+          "deaths": 36,
+          "kdRatio": 0.05555555555555555
+        },
+        {
+          "username": "Angel",
+          "rank": 6,
           "minesPlaced": 138873,
           "playerRank": 27,
           "kills": 167,
@@ -52,21 +61,12 @@
         },
         {
           "username": "Devil",
-          "rank": 6,
+          "rank": 7,
           "minesPlaced": 126556,
           "playerRank": 27,
           "kills": 80,
           "deaths": 172,
           "kdRatio": 0.46511627906976744
-        },
-        {
-          "username": "BMW",
-          "rank": 7,
-          "minesPlaced": 117634,
-          "playerRank": 27,
-          "kills": 2,
-          "deaths": 34,
-          "kdRatio": 0.058823529411764705
         },
         {
           "username": "Sexy",
@@ -444,11 +444,11 @@
         {
           "username": "BMW",
           "rank": 1,
-          "minesPlaced": 36789,
+          "minesPlaced": 62621,
           "playerRank": 27,
           "kills": 2,
-          "deaths": 34,
-          "kdRatio": 0.058823529411764705
+          "deaths": 36,
+          "kdRatio": 0.05555555555555555
         },
         {
           "username": "Love",
