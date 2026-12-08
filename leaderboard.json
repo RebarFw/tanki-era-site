@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T19:00:06.545+00:00",
+  "updatedAt": "2026-12-08T20:00:06.767+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -29,8 +29,8 @@
           "minesPlaced": 244790,
           "playerRank": 31,
           "kills": 192,
-          "deaths": 302,
-          "kdRatio": 0.6357615894039735
+          "deaths": 303,
+          "kdRatio": 0.6336633663366337
         },
         {
           "username": "Owner",
@@ -465,8 +465,8 @@
           "minesPlaced": 3968,
           "playerRank": 31,
           "kills": 192,
-          "deaths": 302,
-          "kdRatio": 0.6357615894039735
+          "deaths": 303,
+          "kdRatio": 0.6336633663366337
         },
         {
           "username": "King",
