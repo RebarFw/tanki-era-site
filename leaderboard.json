@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T22:00:07.024+00:00",
+  "updatedAt": "2026-12-08T23:00:03.865+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -371,7 +371,7 @@
           "minesPlaced": 149,
           "playerRank": 27,
           "kills": 0,
-          "deaths": 13,
+          "deaths": 14,
           "kdRatio": 0.0
         },
         {
@@ -510,7 +510,7 @@
           "minesPlaced": 149,
           "playerRank": 27,
           "kills": 0,
-          "deaths": 13,
+          "deaths": 14,
           "kdRatio": 0.0
         }
       ],
