@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T18:00:07.010+00:00",
+  "updatedAt": "2026-12-08T19:00:06.545+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -26,7 +26,7 @@
         {
           "username": "LoveSick",
           "rank": 3,
-          "minesPlaced": 242400,
+          "minesPlaced": 244790,
           "playerRank": 31,
           "kills": 192,
           "deaths": 302,
@@ -366,22 +366,22 @@
           "kdRatio": 0.0
         },
         {
-          "username": "Emin2010",
+          "username": "Athena",
           "rank": 41,
+          "minesPlaced": 123,
+          "playerRank": 79,
+          "kills": 0,
+          "deaths": 39,
+          "kdRatio": 0.0
+        },
+        {
+          "username": "Emin2010",
+          "rank": 42,
           "minesPlaced": 112,
           "playerRank": 27,
           "kills": 22,
           "deaths": 65,
           "kdRatio": 0.3384615384615385
-        },
-        {
-          "username": "Athena",
-          "rank": 42,
-          "minesPlaced": 105,
-          "playerRank": 79,
-          "kills": 0,
-          "deaths": 39,
-          "kdRatio": 0.0
         },
         {
           "username": "Foxic",
@@ -460,8 +460,17 @@
           "kdRatio": 1.1594202898550725
         },
         {
-          "username": "King",
+          "username": "LoveSick",
           "rank": 3,
+          "minesPlaced": 3968,
+          "playerRank": 31,
+          "kills": 192,
+          "deaths": 302,
+          "kdRatio": 0.6357615894039735
+        },
+        {
+          "username": "King",
+          "rank": 4,
           "minesPlaced": 3140,
           "playerRank": 27,
           "kills": 29,
@@ -470,7 +479,7 @@
         },
         {
           "username": "Lukas",
-          "rank": 4,
+          "rank": 5,
           "minesPlaced": 1687,
           "playerRank": 27,
           "kills": 92,
@@ -478,13 +487,13 @@
           "kdRatio": 0.8598130841121495
         },
         {
-          "username": "LoveSick",
-          "rank": 5,
-          "minesPlaced": 1578,
-          "playerRank": 31,
-          "kills": 192,
-          "deaths": 302,
-          "kdRatio": 0.6357615894039735
+          "username": "Athena",
+          "rank": 6,
+          "minesPlaced": 18,
+          "playerRank": 79,
+          "kills": 0,
+          "deaths": 39,
+          "kdRatio": 0.0
         }
       ],
       "weekStart": "2026-12-07",
