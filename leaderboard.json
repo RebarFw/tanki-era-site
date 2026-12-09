@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T19:00:06.200+00:00",
+  "updatedAt": "2026-12-09T20:00:06.217+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -366,8 +366,17 @@
           "kdRatio": 0.14285714285714285
         },
         {
-          "username": "Example",
+          "username": "Emin2010",
           "rank": 41,
+          "minesPlaced": 162,
+          "playerRank": 27,
+          "kills": 25,
+          "deaths": 79,
+          "kdRatio": 0.31645569620253167
+        },
+        {
+          "username": "Example",
+          "rank": 42,
           "minesPlaced": 149,
           "playerRank": 27,
           "kills": 0,
@@ -376,21 +385,12 @@
         },
         {
           "username": "Hi",
-          "rank": 42,
+          "rank": 43,
           "minesPlaced": 147,
           "playerRank": 27,
           "kills": 0,
           "deaths": 1,
           "kdRatio": 0.0
-        },
-        {
-          "username": "Emin2010",
-          "rank": 43,
-          "minesPlaced": 113,
-          "playerRank": 27,
-          "kills": 25,
-          "deaths": 77,
-          "kdRatio": 0.3246753246753247
         },
         {
           "username": "Foxic",
@@ -523,22 +523,22 @@
           "kdRatio": 0.0
         },
         {
-          "username": "Ghost",
+          "username": "Emin2010",
           "rank": 9,
+          "minesPlaced": 50,
+          "playerRank": 27,
+          "kills": 25,
+          "deaths": 79,
+          "kdRatio": 0.31645569620253167
+        },
+        {
+          "username": "Ghost",
+          "rank": 10,
           "minesPlaced": 12,
           "playerRank": 27,
           "kills": 3,
           "deaths": 57,
           "kdRatio": 0.05263157894736842
-        },
-        {
-          "username": "Emin2010",
-          "rank": 10,
-          "minesPlaced": 1,
-          "playerRank": 27,
-          "kills": 25,
-          "deaths": 77,
-          "kdRatio": 0.3246753246753247
         }
       ],
       "weekStart": "2026-12-07",
