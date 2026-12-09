@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T13:00:07.159+00:00",
+  "updatedAt": "2026-12-09T14:00:00.717+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -44,7 +44,7 @@
         {
           "username": "BMW",
           "rank": 5,
-          "minesPlaced": 144361,
+          "minesPlaced": 172138,
           "playerRank": 27,
           "kills": 2,
           "deaths": 37,
@@ -453,7 +453,7 @@
         {
           "username": "BMW",
           "rank": 1,
-          "minesPlaced": 63516,
+          "minesPlaced": 91293,
           "playerRank": 27,
           "kills": 2,
           "deaths": 37,
