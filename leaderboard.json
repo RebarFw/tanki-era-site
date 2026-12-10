@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T17:00:04.680+00:00",
+  "updatedAt": "2026-12-10T18:00:02.907+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -15,22 +15,22 @@
           "kdRatio": 1.1594202898550725
         },
         {
-          "username": "Lukas",
+          "username": "LoveSick",
           "rank": 2,
+          "minesPlaced": 317460,
+          "playerRank": 31,
+          "kills": 229,
+          "deaths": 336,
+          "kdRatio": 0.6815476190476191
+        },
+        {
+          "username": "Lukas",
+          "rank": 3,
           "minesPlaced": 315235,
           "playerRank": 27,
           "kills": 92,
           "deaths": 107,
           "kdRatio": 0.8598130841121495
-        },
-        {
-          "username": "LoveSick",
-          "rank": 3,
-          "minesPlaced": 286803,
-          "playerRank": 31,
-          "kills": 204,
-          "deaths": 313,
-          "kdRatio": 0.6517571884984026
         },
         {
           "username": "Owner",
@@ -87,8 +87,17 @@
           "kdRatio": 1.3614457831325302
         },
         {
-          "username": "Monkey",
+          "username": "King",
           "rank": 10,
+          "minesPlaced": 71117,
+          "playerRank": 27,
+          "kills": 53,
+          "deaths": 93,
+          "kdRatio": 0.5698924731182796
+        },
+        {
+          "username": "Monkey",
+          "rank": 11,
           "minesPlaced": 55613,
           "playerRank": 27,
           "kills": 40,
@@ -97,7 +106,7 @@
         },
         {
           "username": "000",
-          "rank": 11,
+          "rank": 12,
           "minesPlaced": 48243,
           "playerRank": 27,
           "kills": 50,
@@ -106,7 +115,7 @@
         },
         {
           "username": "Y.9",
-          "rank": 12,
+          "rank": 13,
           "minesPlaced": 44404,
           "playerRank": 27,
           "kills": 7,
@@ -115,21 +124,12 @@
         },
         {
           "username": "LIGHT-IN-THE-DARK",
-          "rank": 13,
+          "rank": 14,
           "minesPlaced": 42153,
           "playerRank": 27,
           "kills": 39,
           "deaths": 47,
           "kdRatio": 0.8297872340425532
-        },
-        {
-          "username": "King",
-          "rank": 14,
-          "minesPlaced": 41804,
-          "playerRank": 27,
-          "kills": 32,
-          "deaths": 72,
-          "kdRatio": 0.4444444444444444
         },
         {
           "username": "Die",
@@ -323,11 +323,11 @@
         {
           "username": "Athena",
           "rank": 36,
-          "minesPlaced": 2288,
+          "minesPlaced": 2959,
           "playerRank": 30,
-          "kills": 2,
-          "deaths": 77,
-          "kdRatio": 0.025974025974025976
+          "kills": 3,
+          "deaths": 104,
+          "kdRatio": 0.028846153846153848
         },
         {
           "username": "Satin",
@@ -380,7 +380,7 @@
           "minesPlaced": 150,
           "playerRank": 27,
           "kills": 0,
-          "deaths": 48,
+          "deaths": 52,
           "kdRatio": 0.0
         },
         {
@@ -462,15 +462,24 @@
         {
           "username": "LoveSick",
           "rank": 2,
-          "minesPlaced": 45984,
+          "minesPlaced": 76639,
           "playerRank": 31,
-          "kills": 204,
-          "deaths": 313,
-          "kdRatio": 0.6517571884984026
+          "kills": 229,
+          "deaths": 336,
+          "kdRatio": 0.6815476190476191
+        },
+        {
+          "username": "King",
+          "rank": 3,
+          "minesPlaced": 36923,
+          "playerRank": 27,
+          "kills": 53,
+          "deaths": 93,
+          "kdRatio": 0.5698924731182796
         },
         {
           "username": "Love",
-          "rank": 3,
+          "rank": 4,
           "minesPlaced": 16977,
           "playerRank": 27,
           "kills": 160,
@@ -478,22 +487,13 @@
           "kdRatio": 1.1594202898550725
         },
         {
-          "username": "King",
-          "rank": 4,
-          "minesPlaced": 7611,
-          "playerRank": 27,
-          "kills": 32,
-          "deaths": 72,
-          "kdRatio": 0.4444444444444444
-        },
-        {
           "username": "Athena",
           "rank": 5,
-          "minesPlaced": 2183,
+          "minesPlaced": 2854,
           "playerRank": 30,
-          "kills": 2,
-          "deaths": 77,
-          "kdRatio": 0.025974025974025976
+          "kills": 3,
+          "deaths": 104,
+          "kdRatio": 0.028846153846153848
         },
         {
           "username": "Lukas",
@@ -528,7 +528,7 @@
           "minesPlaced": 150,
           "playerRank": 27,
           "kills": 0,
-          "deaths": 48,
+          "deaths": 52,
           "kdRatio": 0.0
         },
         {
