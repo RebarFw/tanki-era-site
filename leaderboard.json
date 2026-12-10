@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T02:00:03.060+00:00",
+  "updatedAt": "2026-12-10T03:00:06.849+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -326,8 +326,8 @@
           "minesPlaced": 2238,
           "playerRank": 79,
           "kills": 2,
-          "deaths": 66,
-          "kdRatio": 0.030303030303030304
+          "deaths": 70,
+          "kdRatio": 0.02857142857142857
         },
         {
           "username": "Satin",
@@ -380,7 +380,7 @@
           "minesPlaced": 150,
           "playerRank": 27,
           "kills": 0,
-          "deaths": 38,
+          "deaths": 48,
           "kdRatio": 0.0
         },
         {
@@ -492,8 +492,8 @@
           "minesPlaced": 2133,
           "playerRank": 79,
           "kills": 2,
-          "deaths": 66,
-          "kdRatio": 0.030303030303030304
+          "deaths": 70,
+          "kdRatio": 0.02857142857142857
         },
         {
           "username": "Lukas",
@@ -519,7 +519,7 @@
           "minesPlaced": 150,
           "playerRank": 27,
           "kills": 0,
-          "deaths": 38,
+          "deaths": 48,
           "kdRatio": 0.0
         },
         {
