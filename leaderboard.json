@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T17:00:01.490+00:00",
+  "updatedAt": "2026-12-11T18:00:01.534+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -8,11 +8,11 @@
         {
           "username": "Love",
           "rank": 1,
-          "minesPlaced": 501063,
+          "minesPlaced": 520180,
           "playerRank": 27,
-          "kills": 160,
-          "deaths": 138,
-          "kdRatio": 1.1594202898550725
+          "kills": 162,
+          "deaths": 140,
+          "kdRatio": 1.1571428571428573
         },
         {
           "username": "LoveSick",
@@ -191,8 +191,8 @@
           "minesPlaced": 15186,
           "playerRank": 27,
           "kills": 9,
-          "deaths": 171,
-          "kdRatio": 0.05263157894736842
+          "deaths": 177,
+          "kdRatio": 0.05084745762711865
         },
         {
           "username": "After",
@@ -469,22 +469,22 @@
           "kdRatio": 0.05263157894736842
         },
         {
-          "username": "King",
+          "username": "Love",
           "rank": 3,
+          "minesPlaced": 48024,
+          "playerRank": 27,
+          "kills": 162,
+          "deaths": 140,
+          "kdRatio": 1.1571428571428573
+        },
+        {
+          "username": "King",
+          "rank": 4,
           "minesPlaced": 39986,
           "playerRank": 27,
           "kills": 56,
           "deaths": 94,
           "kdRatio": 0.5957446808510638
-        },
-        {
-          "username": "Love",
-          "rank": 4,
-          "minesPlaced": 28906,
-          "playerRank": 27,
-          "kills": 160,
-          "deaths": 138,
-          "kdRatio": 1.1594202898550725
         },
         {
           "username": "LIGHT-IN-THE-DARK",
@@ -501,8 +501,8 @@
           "minesPlaced": 6606,
           "playerRank": 27,
           "kills": 9,
-          "deaths": 171,
-          "kdRatio": 0.05263157894736842
+          "deaths": 177,
+          "kdRatio": 0.05084745762711865
         },
         {
           "username": "Athena",
