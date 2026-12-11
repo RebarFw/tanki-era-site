@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T19:00:03.255+00:00",
+  "updatedAt": "2026-12-11T20:00:01.565+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -8,11 +8,11 @@
         {
           "username": "Love",
           "rank": 1,
-          "minesPlaced": 522256,
+          "minesPlaced": 529609,
           "playerRank": 27,
-          "kills": 167,
+          "kills": 197,
           "deaths": 141,
-          "kdRatio": 1.1843971631205674
+          "kdRatio": 1.3971631205673758
         },
         {
           "username": "LoveSick",
@@ -188,11 +188,11 @@
         {
           "username": "Ghost",
           "rank": 21,
-          "minesPlaced": 15186,
+          "minesPlaced": 16366,
           "playerRank": 27,
           "kills": 9,
-          "deaths": 182,
-          "kdRatio": 0.04945054945054945
+          "deaths": 213,
+          "kdRatio": 0.04225352112676056
         },
         {
           "username": "After",
@@ -324,7 +324,7 @@
           "username": "Athena",
           "rank": 36,
           "minesPlaced": 2959,
-          "playerRank": 30,
+          "playerRank": 31,
           "kills": 3,
           "deaths": 104,
           "kdRatio": 0.028846153846153848
@@ -471,11 +471,11 @@
         {
           "username": "Love",
           "rank": 3,
-          "minesPlaced": 50099,
+          "minesPlaced": 57454,
           "playerRank": 27,
-          "kills": 167,
+          "kills": 197,
           "deaths": 141,
-          "kdRatio": 1.1843971631205674
+          "kdRatio": 1.3971631205673758
         },
         {
           "username": "King",
@@ -498,17 +498,17 @@
         {
           "username": "Ghost",
           "rank": 6,
-          "minesPlaced": 6606,
+          "minesPlaced": 7788,
           "playerRank": 27,
           "kills": 9,
-          "deaths": 182,
-          "kdRatio": 0.04945054945054945
+          "deaths": 213,
+          "kdRatio": 0.04225352112676056
         },
         {
           "username": "Athena",
           "rank": 7,
           "minesPlaced": 2854,
-          "playerRank": 30,
+          "playerRank": 31,
           "kills": 3,
           "deaths": 104,
           "kdRatio": 0.028846153846153848
