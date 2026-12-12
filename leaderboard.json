@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T06:00:01.300+00:00",
+  "updatedAt": "2026-12-12T07:00:00.910+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -285,8 +285,17 @@
           "kdRatio": 0.25806451612903225
         },
         {
-          "username": "aaa",
+          "username": "Athena",
           "rank": 32,
+          "minesPlaced": 5651,
+          "playerRank": 36,
+          "kills": 3,
+          "deaths": 107,
+          "kdRatio": 0.028037383177570093
+        },
+        {
+          "username": "aaa",
+          "rank": 33,
           "minesPlaced": 5214,
           "playerRank": 27,
           "kills": 11,
@@ -295,21 +304,12 @@
         },
         {
           "username": "marble",
-          "rank": 33,
+          "rank": 34,
           "minesPlaced": 4749,
           "playerRank": 27,
           "kills": 4,
           "deaths": 6,
           "kdRatio": 0.6666666666666666
-        },
-        {
-          "username": "Athena",
-          "rank": 34,
-          "minesPlaced": 3321,
-          "playerRank": 36,
-          "kills": 3,
-          "deaths": 107,
-          "kdRatio": 0.028037383177570093
         },
         {
           "username": "M0riArtI",
@@ -507,7 +507,7 @@
         {
           "username": "Athena",
           "rank": 7,
-          "minesPlaced": 3216,
+          "minesPlaced": 5546,
           "playerRank": 36,
           "kills": 3,
           "deaths": 107,
