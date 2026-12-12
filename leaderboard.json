@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T21:00:00.984+00:00",
+  "updatedAt": "2026-12-12T22:00:01.131+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -17,11 +17,11 @@
         {
           "username": "LoveSick",
           "rank": 2,
-          "minesPlaced": 421637,
+          "minesPlaced": 449013,
           "playerRank": 31,
           "kills": 349,
-          "deaths": 432,
-          "kdRatio": 0.8078703703703703
+          "deaths": 440,
+          "kdRatio": 0.7931818181818182
         },
         {
           "username": "Lukas",
@@ -182,8 +182,8 @@
           "minesPlaced": 24405,
           "playerRank": 27,
           "kills": 9,
-          "deaths": 291,
-          "kdRatio": 0.030927835051546393
+          "deaths": 294,
+          "kdRatio": 0.030612244897959183
         },
         {
           "username": "Tibo",
@@ -453,11 +453,11 @@
         {
           "username": "LoveSick",
           "rank": 1,
-          "minesPlaced": 180815,
+          "minesPlaced": 208191,
           "playerRank": 31,
           "kills": 349,
-          "deaths": 432,
-          "kdRatio": 0.8078703703703703
+          "deaths": 440,
+          "kdRatio": 0.7931818181818182
         },
         {
           "username": "BMW",
@@ -501,8 +501,8 @@
           "minesPlaced": 15825,
           "playerRank": 27,
           "kills": 9,
-          "deaths": 291,
-          "kdRatio": 0.030927835051546393
+          "deaths": 294,
+          "kdRatio": 0.030612244897959183
         },
         {
           "username": "LIGHT-IN-THE-DARK",
