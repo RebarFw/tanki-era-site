@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T22:00:01.131+00:00",
+  "updatedAt": "2026-12-12T23:00:01.653+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -179,11 +179,11 @@
         {
           "username": "Ghost",
           "rank": 20,
-          "minesPlaced": 24405,
+          "minesPlaced": 24452,
           "playerRank": 27,
           "kills": 9,
-          "deaths": 294,
-          "kdRatio": 0.030612244897959183
+          "deaths": 295,
+          "kdRatio": 0.030508474576271188
         },
         {
           "username": "Tibo",
@@ -498,11 +498,11 @@
         {
           "username": "Ghost",
           "rank": 6,
-          "minesPlaced": 15825,
+          "minesPlaced": 15872,
           "playerRank": 27,
           "kills": 9,
-          "deaths": 294,
-          "kdRatio": 0.030612244897959183
+          "deaths": 295,
+          "kdRatio": 0.030508474576271188
         },
         {
           "username": "LIGHT-IN-THE-DARK",
