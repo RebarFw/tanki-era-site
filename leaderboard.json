@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T19:00:01.428+00:00",
+  "updatedAt": "2026-12-12T20:00:02.562+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -17,20 +17,20 @@
         {
           "username": "LoveSick",
           "rank": 2,
-          "minesPlaced": 393270,
+          "minesPlaced": 412456,
           "playerRank": 31,
-          "kills": 331,
-          "deaths": 363,
-          "kdRatio": 0.9118457300275482
+          "kills": 344,
+          "deaths": 407,
+          "kdRatio": 0.8452088452088452
         },
         {
           "username": "Lukas",
           "rank": 3,
-          "minesPlaced": 325485,
+          "minesPlaced": 348950,
           "playerRank": 27,
-          "kills": 92,
-          "deaths": 107,
-          "kdRatio": 0.8598130841121495
+          "kills": 117,
+          "deaths": 128,
+          "kdRatio": 0.9140625
         },
         {
           "username": "Owner",
@@ -453,11 +453,11 @@
         {
           "username": "LoveSick",
           "rank": 1,
-          "minesPlaced": 152448,
+          "minesPlaced": 171636,
           "playerRank": 31,
-          "kills": 331,
-          "deaths": 363,
-          "kdRatio": 0.9118457300275482
+          "kills": 344,
+          "deaths": 407,
+          "kdRatio": 0.8452088452088452
         },
         {
           "username": "BMW",
@@ -487,22 +487,22 @@
           "kdRatio": 0.5957446808510638
         },
         {
-          "username": "Ghost",
+          "username": "Lukas",
           "rank": 5,
+          "minesPlaced": 35406,
+          "playerRank": 27,
+          "kills": 117,
+          "deaths": 128,
+          "kdRatio": 0.9140625
+        },
+        {
+          "username": "Ghost",
+          "rank": 6,
           "minesPlaced": 15825,
           "playerRank": 27,
           "kills": 9,
           "deaths": 291,
           "kdRatio": 0.030927835051546393
-        },
-        {
-          "username": "Lukas",
-          "rank": 6,
-          "minesPlaced": 11937,
-          "playerRank": 27,
-          "kills": 92,
-          "deaths": 107,
-          "kdRatio": 0.8598130841121495
         },
         {
           "username": "LIGHT-IN-THE-DARK",
