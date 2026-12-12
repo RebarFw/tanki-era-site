@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T13:00:01.568+00:00",
+  "updatedAt": "2026-12-12T14:00:02.131+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -26,7 +26,7 @@
         {
           "username": "Lukas",
           "rank": 3,
-          "minesPlaced": 315235,
+          "minesPlaced": 325485,
           "playerRank": 27,
           "kills": 92,
           "deaths": 107,
@@ -496,8 +496,17 @@
           "kdRatio": 0.030927835051546393
         },
         {
-          "username": "LIGHT-IN-THE-DARK",
+          "username": "Lukas",
           "rank": 6,
+          "minesPlaced": 11937,
+          "playerRank": 27,
+          "kills": 92,
+          "deaths": 107,
+          "kdRatio": 0.8598130841121495
+        },
+        {
+          "username": "LIGHT-IN-THE-DARK",
+          "rank": 7,
           "minesPlaced": 10266,
           "playerRank": 27,
           "kills": 39,
@@ -506,21 +515,12 @@
         },
         {
           "username": "Athena",
-          "rank": 7,
+          "rank": 8,
           "minesPlaced": 5546,
           "playerRank": 36,
           "kills": 3,
           "deaths": 107,
           "kdRatio": 0.028037383177570093
-        },
-        {
-          "username": "Lukas",
-          "rank": 8,
-          "minesPlaced": 1687,
-          "playerRank": 27,
-          "kills": 92,
-          "deaths": 107,
-          "kdRatio": 0.8598130841121495
         },
         {
           "username": "Owner",
