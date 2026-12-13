@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T12:00:02.074+00:00",
+  "updatedAt": "2026-12-13T13:00:01.620+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -26,7 +26,7 @@
         {
           "username": "Lukas",
           "rank": 3,
-          "minesPlaced": 361853,
+          "minesPlaced": 365820,
           "playerRank": 27,
           "kills": 136,
           "deaths": 133,
@@ -480,7 +480,7 @@
         {
           "username": "Lukas",
           "rank": 4,
-          "minesPlaced": 48305,
+          "minesPlaced": 52272,
           "playerRank": 27,
           "kills": 136,
           "deaths": 133,
