@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T14:00:02.193+00:00",
+  "updatedAt": "2026-12-13T15:00:01.897+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -35,7 +35,7 @@
         {
           "username": "Owner",
           "rank": 4,
-          "minesPlaced": 202110,
+          "minesPlaced": 202933,
           "playerRank": 27,
           "kills": 106,
           "deaths": 147,
@@ -44,11 +44,11 @@
         {
           "username": "BMW",
           "rank": 5,
-          "minesPlaced": 183298,
+          "minesPlaced": 193094,
           "playerRank": 27,
           "kills": 2,
-          "deaths": 38,
-          "kdRatio": 0.05263157894736842
+          "deaths": 40,
+          "kdRatio": 0.05
         },
         {
           "username": "Angel",
@@ -462,11 +462,11 @@
         {
           "username": "BMW",
           "rank": 2,
-          "minesPlaced": 102453,
+          "minesPlaced": 112249,
           "playerRank": 27,
           "kills": 2,
-          "deaths": 38,
-          "kdRatio": 0.05263157894736842
+          "deaths": 40,
+          "kdRatio": 0.05
         },
         {
           "username": "Love",
@@ -525,7 +525,7 @@
         {
           "username": "Owner",
           "rank": 9,
-          "minesPlaced": 1531,
+          "minesPlaced": 2354,
           "playerRank": 27,
           "kills": 106,
           "deaths": 147,
