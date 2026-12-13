@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T09:00:01.413+00:00",
+  "updatedAt": "2026-12-13T10:00:01.454+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -26,7 +26,7 @@
         {
           "username": "Lukas",
           "rank": 3,
-          "minesPlaced": 360311,
+          "minesPlaced": 361853,
           "playerRank": 27,
           "kills": 136,
           "deaths": 133,
@@ -224,7 +224,7 @@
         {
           "username": "Lex",
           "rank": 25,
-          "minesPlaced": 13113,
+          "minesPlaced": 13379,
           "playerRank": 27,
           "kills": 18,
           "deaths": 33,
@@ -480,7 +480,7 @@
         {
           "username": "Lukas",
           "rank": 4,
-          "minesPlaced": 46763,
+          "minesPlaced": 48305,
           "playerRank": 27,
           "kills": 136,
           "deaths": 133,
@@ -534,7 +534,7 @@
         {
           "username": "Lex",
           "rank": 10,
-          "minesPlaced": 948,
+          "minesPlaced": 1214,
           "playerRank": 27,
           "kills": 18,
           "deaths": 33,
