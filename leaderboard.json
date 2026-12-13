@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T19:00:01.333+00:00",
+  "updatedAt": "2026-12-13T20:00:00.970+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -186,22 +186,22 @@
           "kdRatio": 0.030508474576271188
         },
         {
-          "username": "Tibo",
+          "username": "Lex",
           "rank": 21,
+          "minesPlaced": 20304,
+          "playerRank": 27,
+          "kills": 18,
+          "deaths": 37,
+          "kdRatio": 0.4864864864864865
+        },
+        {
+          "username": "Tibo",
+          "rank": 22,
           "minesPlaced": 16646,
           "playerRank": 31,
           "kills": 1,
           "deaths": 17,
           "kdRatio": 0.058823529411764705
-        },
-        {
-          "username": "Lex",
-          "rank": 22,
-          "minesPlaced": 15128,
-          "playerRank": 27,
-          "kills": 18,
-          "deaths": 33,
-          "kdRatio": 0.5454545454545454
         },
         {
           "username": "After",
@@ -514,22 +514,22 @@
           "kdRatio": 0.78
         },
         {
-          "username": "Juliet",
+          "username": "Lex",
           "rank": 8,
+          "minesPlaced": 8139,
+          "playerRank": 27,
+          "kills": 18,
+          "deaths": 37,
+          "kdRatio": 0.4864864864864865
+        },
+        {
+          "username": "Juliet",
+          "rank": 9,
           "minesPlaced": 5546,
           "playerRank": 36,
           "kills": 3,
           "deaths": 107,
           "kdRatio": 0.028037383177570093
-        },
-        {
-          "username": "Lex",
-          "rank": 9,
-          "minesPlaced": 2963,
-          "playerRank": 27,
-          "kills": 18,
-          "deaths": 33,
-          "kdRatio": 0.5454545454545454
         },
         {
           "username": "Owner",
