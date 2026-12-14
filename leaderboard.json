@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T15:00:02.056+00:00",
+  "updatedAt": "2026-12-14T16:00:01.655+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -161,7 +161,7 @@
         {
           "username": "Petrika",
           "rank": 18,
-          "minesPlaced": 27726,
+          "minesPlaced": 27754,
           "playerRank": 27,
           "kills": 22,
           "deaths": 39,
@@ -485,6 +485,15 @@
           "kills": 33,
           "deaths": 97,
           "kdRatio": 0.3402061855670103
+        },
+        {
+          "username": "Petrika",
+          "rank": 5,
+          "minesPlaced": 28,
+          "playerRank": 27,
+          "kills": 22,
+          "deaths": 39,
+          "kdRatio": 0.5641025641025641
         }
       ],
       "weekStart": "2026-12-14",
