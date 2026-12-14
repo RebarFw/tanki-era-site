@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T11:00:02.232+00:00",
+  "updatedAt": "2026-12-14T12:00:02.648+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -44,11 +44,11 @@
         {
           "username": "BMW",
           "rank": 5,
-          "minesPlaced": 193094,
+          "minesPlaced": 193186,
           "playerRank": 27,
           "kills": 2,
-          "deaths": 40,
-          "kdRatio": 0.05
+          "deaths": 41,
+          "kdRatio": 0.04878048780487805
         },
         {
           "username": "Angel",
@@ -469,8 +469,17 @@
           "kdRatio": 0.7695652173913043
         },
         {
-          "username": "Emin2010",
+          "username": "BMW",
           "rank": 3,
+          "minesPlaced": 92,
+          "playerRank": 27,
+          "kills": 2,
+          "deaths": 41,
+          "kdRatio": 0.04878048780487805
+        },
+        {
+          "username": "Emin2010",
+          "rank": 4,
           "minesPlaced": 69,
           "playerRank": 27,
           "kills": 33,
