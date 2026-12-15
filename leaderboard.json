@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T03:00:00.745+00:00",
+  "updatedAt": "2026-12-15T04:00:00.917+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -17,7 +17,7 @@
         {
           "username": "LoveSick",
           "rank": 2,
-          "minesPlaced": 529731,
+          "minesPlaced": 538512,
           "playerRank": 31,
           "kills": 393,
           "deaths": 504,
@@ -422,7 +422,7 @@
         {
           "username": "Christmas",
           "rank": 47,
-          "minesPlaced": 14,
+          "minesPlaced": 39,
           "playerRank": 528,
           "kills": 0,
           "deaths": 1,
@@ -462,7 +462,7 @@
         {
           "username": "LoveSick",
           "rank": 1,
-          "minesPlaced": 67294,
+          "minesPlaced": 76075,
           "playerRank": 31,
           "kills": 393,
           "deaths": 504,
@@ -514,22 +514,22 @@
           "kdRatio": 0.3402061855670103
         },
         {
-          "username": "Petrika",
+          "username": "Christmas",
           "rank": 7,
+          "minesPlaced": 39,
+          "playerRank": 528,
+          "kills": 0,
+          "deaths": 1,
+          "kdRatio": 0.0
+        },
+        {
+          "username": "Petrika",
+          "rank": 8,
           "minesPlaced": 28,
           "playerRank": 27,
           "kills": 22,
           "deaths": 39,
           "kdRatio": 0.5641025641025641
-        },
-        {
-          "username": "Christmas",
-          "rank": 8,
-          "minesPlaced": 14,
-          "playerRank": 528,
-          "kills": 0,
-          "deaths": 1,
-          "kdRatio": 0.0
         },
         {
           "username": "Angel",
