@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T15:00:00.806+00:00",
+  "updatedAt": "2026-12-15T16:00:00.803+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -56,8 +56,8 @@
           "minesPlaced": 148493,
           "playerRank": 27,
           "kills": 167,
-          "deaths": 256,
-          "kdRatio": 0.65234375
+          "deaths": 259,
+          "kdRatio": 0.6447876447876448
         },
         {
           "username": "Devil",
@@ -546,8 +546,8 @@
           "minesPlaced": 10,
           "playerRank": 27,
           "kills": 167,
-          "deaths": 256,
-          "kdRatio": 0.65234375
+          "deaths": 259,
+          "kdRatio": 0.6447876447876448
         }
       ],
       "weekStart": "2026-12-14",
