@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T01:00:00.837+00:00",
+  "updatedAt": "2026-12-15T02:00:00.915+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -17,11 +17,11 @@
         {
           "username": "LoveSick",
           "rank": 2,
-          "minesPlaced": 522896,
+          "minesPlaced": 529731,
           "playerRank": 31,
           "kills": 393,
-          "deaths": 501,
-          "kdRatio": 0.7844311377245509
+          "deaths": 504,
+          "kdRatio": 0.7797619047619048
         },
         {
           "username": "Lukas",
@@ -420,8 +420,17 @@
           "kdRatio": 0.0
         },
         {
-          "username": "test1",
+          "username": "Christmas",
           "rank": 47,
+          "minesPlaced": 14,
+          "playerRank": 528,
+          "kills": 0,
+          "deaths": 1,
+          "kdRatio": 0.0
+        },
+        {
+          "username": "test1",
+          "rank": 48,
           "minesPlaced": 5,
           "playerRank": 27,
           "kills": 0,
@@ -430,7 +439,7 @@
         },
         {
           "username": "123",
-          "rank": 48,
+          "rank": 49,
           "minesPlaced": 1,
           "playerRank": 27,
           "kills": 0,
@@ -439,7 +448,7 @@
         },
         {
           "username": "Creative",
-          "rank": 49,
+          "rank": 50,
           "minesPlaced": 1,
           "playerRank": 27,
           "kills": 6,
@@ -453,11 +462,11 @@
         {
           "username": "LoveSick",
           "rank": 1,
-          "minesPlaced": 60460,
+          "minesPlaced": 67294,
           "playerRank": 31,
           "kills": 393,
-          "deaths": 501,
-          "kdRatio": 0.7844311377245509
+          "deaths": 504,
+          "kdRatio": 0.7797619047619048
         },
         {
           "username": "Love",
@@ -514,8 +523,17 @@
           "kdRatio": 0.5641025641025641
         },
         {
-          "username": "Angel",
+          "username": "Christmas",
           "rank": 8,
+          "minesPlaced": 14,
+          "playerRank": 528,
+          "kills": 0,
+          "deaths": 1,
+          "kdRatio": 0.0
+        },
+        {
+          "username": "Angel",
+          "rank": 9,
           "minesPlaced": 10,
           "playerRank": 27,
           "kills": 167,
