@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T02:00:00.915+00:00",
+  "updatedAt": "2026-12-15T03:00:00.745+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -290,8 +290,8 @@
           "minesPlaced": 5651,
           "playerRank": 36,
           "kills": 3,
-          "deaths": 107,
-          "kdRatio": 0.028037383177570093
+          "deaths": 108,
+          "kdRatio": 0.027777777777777776
         },
         {
           "username": "aaa",
