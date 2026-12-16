@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T17:00:00.737+00:00",
+  "updatedAt": "2026-12-16T18:00:00.897+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -368,11 +368,11 @@
         {
           "username": "Emin2010",
           "rank": 41,
-          "minesPlaced": 233,
+          "minesPlaced": 245,
           "playerRank": 27,
           "kills": 33,
-          "deaths": 97,
-          "kdRatio": 0.3402061855670103
+          "deaths": 103,
+          "kdRatio": 0.32038834951456313
         },
         {
           "username": "Dude",
@@ -525,11 +525,11 @@
         {
           "username": "Emin2010",
           "rank": 8,
-          "minesPlaced": 69,
+          "minesPlaced": 81,
           "playerRank": 27,
           "kills": 33,
-          "deaths": 97,
-          "kdRatio": 0.3402061855670103
+          "deaths": 103,
+          "kdRatio": 0.32038834951456313
         },
         {
           "username": "Christmas",
