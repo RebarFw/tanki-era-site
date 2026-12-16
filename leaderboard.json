@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T19:00:00.739+00:00",
+  "updatedAt": "2026-12-16T20:00:00.760+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -71,11 +71,11 @@
         {
           "username": "King",
           "rank": 8,
-          "minesPlaced": 100724,
+          "minesPlaced": 105435,
           "playerRank": 27,
           "kills": 83,
-          "deaths": 124,
-          "kdRatio": 0.6693548387096774
+          "deaths": 125,
+          "kdRatio": 0.664
         },
         {
           "username": "Sexy",
@@ -480,11 +480,11 @@
         {
           "username": "King",
           "rank": 3,
-          "minesPlaced": 26543,
+          "minesPlaced": 31254,
           "playerRank": 27,
           "kills": 83,
-          "deaths": 124,
-          "kdRatio": 0.6693548387096774
+          "deaths": 125,
+          "kdRatio": 0.664
         },
         {
           "username": "LIGHT-IN-THE-DARK",
