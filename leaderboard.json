@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T16:00:00.728+00:00",
+  "updatedAt": "2026-12-16T17:00:00.737+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -8,7 +8,7 @@
         {
           "username": "Love",
           "rank": 1,
-          "minesPlaced": 682923,
+          "minesPlaced": 698550,
           "playerRank": 27,
           "kills": 293,
           "deaths": 148,
@@ -56,8 +56,8 @@
           "minesPlaced": 148493,
           "playerRank": 27,
           "kills": 167,
-          "deaths": 259,
-          "kdRatio": 0.6447876447876448
+          "deaths": 261,
+          "kdRatio": 0.6398467432950191
         },
         {
           "username": "Devil",
@@ -471,7 +471,7 @@
         {
           "username": "Love",
           "rank": 2,
-          "minesPlaced": 51319,
+          "minesPlaced": 66946,
           "playerRank": 27,
           "kills": 293,
           "deaths": 148,
@@ -555,8 +555,8 @@
           "minesPlaced": 10,
           "playerRank": 27,
           "kills": 167,
-          "deaths": 259,
-          "kdRatio": 0.6447876447876448
+          "deaths": 261,
+          "kdRatio": 0.6398467432950191
         }
       ],
       "weekStart": "2026-12-14",
