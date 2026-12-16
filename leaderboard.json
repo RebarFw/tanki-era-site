@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T12:00:00.704+00:00",
+  "updatedAt": "2026-12-16T13:00:00.816+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -20,8 +20,8 @@
           "minesPlaced": 567000,
           "playerRank": 31,
           "kills": 399,
-          "deaths": 559,
-          "kdRatio": 0.7137745974955277
+          "deaths": 561,
+          "kdRatio": 0.7112299465240641
         },
         {
           "username": "Lukas",
@@ -44,11 +44,11 @@
         {
           "username": "BMW",
           "rank": 5,
-          "minesPlaced": 194467,
+          "minesPlaced": 195722,
           "playerRank": 27,
           "kills": 2,
-          "deaths": 41,
-          "kdRatio": 0.04878048780487805
+          "deaths": 45,
+          "kdRatio": 0.044444444444444446
         },
         {
           "username": "Angel",
@@ -350,7 +350,7 @@
         {
           "username": "Romeo",
           "rank": 39,
-          "minesPlaced": 362,
+          "minesPlaced": 888,
           "playerRank": 27,
           "kills": 0,
           "deaths": 70,
@@ -424,9 +424,9 @@
           "rank": 47,
           "minesPlaced": 39,
           "playerRank": 528,
-          "kills": 0,
+          "kills": 1,
           "deaths": 5,
-          "kdRatio": 0.0
+          "kdRatio": 0.2
         },
         {
           "username": "test1",
@@ -465,8 +465,8 @@
           "minesPlaced": 104563,
           "playerRank": 31,
           "kills": 399,
-          "deaths": 559,
-          "kdRatio": 0.7137745974955277
+          "deaths": 561,
+          "kdRatio": 0.7112299465240641
         },
         {
           "username": "Love",
@@ -507,16 +507,16 @@
         {
           "username": "BMW",
           "rank": 6,
-          "minesPlaced": 1373,
+          "minesPlaced": 2628,
           "playerRank": 27,
           "kills": 2,
-          "deaths": 41,
-          "kdRatio": 0.04878048780487805
+          "deaths": 45,
+          "kdRatio": 0.044444444444444446
         },
         {
           "username": "Romeo",
           "rank": 7,
-          "minesPlaced": 212,
+          "minesPlaced": 738,
           "playerRank": 27,
           "kills": 0,
           "deaths": 70,
@@ -536,9 +536,9 @@
           "rank": 9,
           "minesPlaced": 39,
           "playerRank": 528,
-          "kills": 0,
+          "kills": 1,
           "deaths": 5,
-          "kdRatio": 0.0
+          "kdRatio": 0.2
         },
         {
           "username": "Petrika",
