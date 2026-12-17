@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T10:00:00.990+00:00",
+  "updatedAt": "2026-12-17T11:00:00.860+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -288,7 +288,7 @@
           "username": "Juliet",
           "rank": 32,
           "minesPlaced": 5651,
-          "playerRank": 36,
+          "playerRank": 31,
           "kills": 3,
           "deaths": 108,
           "kdRatio": 0.027777777777777776
