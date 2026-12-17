@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T14:00:00.691+00:00",
+  "updatedAt": "2026-12-17T15:00:00.698+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -29,8 +29,8 @@
           "minesPlaced": 396613,
           "playerRank": 27,
           "kills": 164,
-          "deaths": 140,
-          "kdRatio": 1.1714285714285715
+          "deaths": 141,
+          "kdRatio": 1.1631205673758864
         },
         {
           "username": "BMW",
@@ -501,8 +501,8 @@
           "minesPlaced": 30027,
           "playerRank": 27,
           "kills": 164,
-          "deaths": 140,
-          "kdRatio": 1.1714285714285715
+          "deaths": 141,
+          "kdRatio": 1.1631205673758864
         },
         {
           "username": "LIGHT-IN-THE-DARK",
