@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T17:00:00.684+00:00",
+  "updatedAt": "2026-12-17T18:00:00.733+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -353,8 +353,8 @@
           "minesPlaced": 968,
           "playerRank": 27,
           "kills": 26,
-          "deaths": 15,
-          "kdRatio": 1.7333333333333334
+          "deaths": 19,
+          "kdRatio": 1.368421052631579
         },
         {
           "username": "Romeo",
