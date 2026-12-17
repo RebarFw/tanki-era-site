@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T23:00:01.520+00:00",
+  "updatedAt": "2026-12-17T00:00:00.794+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -98,7 +98,7 @@
         {
           "username": "LIGHT-IN-THE-DARK",
           "rank": 11,
-          "minesPlaced": 64907,
+          "minesPlaced": 65241,
           "playerRank": 27,
           "kills": 40,
           "deaths": 70,
@@ -489,7 +489,7 @@
         {
           "username": "LIGHT-IN-THE-DARK",
           "rank": 4,
-          "minesPlaced": 12488,
+          "minesPlaced": 12822,
           "playerRank": 27,
           "kills": 40,
           "deaths": 70,
