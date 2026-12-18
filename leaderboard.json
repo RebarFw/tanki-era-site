@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T16:00:00.752+00:00",
+  "updatedAt": "2026-12-18T17:00:00.407+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -71,7 +71,7 @@
         {
           "username": "LIGHT-IN-THE-DARK",
           "rank": 8,
-          "minesPlaced": 107406,
+          "minesPlaced": 108039,
           "playerRank": 27,
           "kills": 55,
           "deaths": 161,
@@ -179,7 +179,7 @@
         {
           "username": "Ghost",
           "rank": 20,
-          "minesPlaced": 24452,
+          "minesPlaced": 24542,
           "playerRank": 27,
           "kills": 9,
           "deaths": 295,
@@ -258,8 +258,17 @@
           "kdRatio": 0.25
         },
         {
-          "username": "Damon",
+          "username": "KOA_control",
           "rank": 29,
+          "minesPlaced": 8500,
+          "playerRank": 27,
+          "kills": 1,
+          "deaths": 41,
+          "kdRatio": 0.024390243902439025
+        },
+        {
+          "username": "Damon",
+          "rank": 30,
           "minesPlaced": 6455,
           "playerRank": 27,
           "kills": 6,
@@ -268,7 +277,7 @@
         },
         {
           "username": "Sol6.1",
-          "rank": 30,
+          "rank": 31,
           "minesPlaced": 6118,
           "playerRank": 31,
           "kills": 52,
@@ -277,21 +286,12 @@
         },
         {
           "username": "999",
-          "rank": 31,
+          "rank": 32,
           "minesPlaced": 6059,
           "playerRank": 27,
           "kills": 8,
           "deaths": 31,
           "kdRatio": 0.25806451612903225
-        },
-        {
-          "username": "KOA_control",
-          "rank": 32,
-          "minesPlaced": 5869,
-          "playerRank": 27,
-          "kills": 1,
-          "deaths": 39,
-          "kdRatio": 0.02564102564102564
         },
         {
           "username": "Juliet",
@@ -456,8 +456,17 @@
           "kdRatio": 0.0
         },
         {
-          "username": "123",
+          "username": "Adam",
           "rank": 51,
+          "minesPlaced": 2,
+          "playerRank": 27,
+          "kills": 0,
+          "deaths": 1,
+          "kdRatio": 0.0
+        },
+        {
+          "username": "123",
+          "rank": 52,
           "minesPlaced": 1,
           "playerRank": 27,
           "kills": 0,
@@ -466,7 +475,7 @@
         },
         {
           "username": "Creative",
-          "rank": 52,
+          "rank": 53,
           "minesPlaced": 1,
           "playerRank": 27,
           "kills": 6,
@@ -498,7 +507,7 @@
         {
           "username": "LIGHT-IN-THE-DARK",
           "rank": 3,
-          "minesPlaced": 54987,
+          "minesPlaced": 55620,
           "playerRank": 27,
           "kills": 55,
           "deaths": 161,
@@ -534,11 +543,11 @@
         {
           "username": "KOA_control",
           "rank": 7,
-          "minesPlaced": 5869,
+          "minesPlaced": 8500,
           "playerRank": 27,
           "kills": 1,
-          "deaths": 39,
-          "kdRatio": 0.02564102564102564
+          "deaths": 41,
+          "kdRatio": 0.024390243902439025
         },
         {
           "username": "Christmas",
@@ -586,8 +595,17 @@
           "kdRatio": 0.6349809885931559
         },
         {
-          "username": "Emin2010",
+          "username": "Ghost",
           "rank": 13,
+          "minesPlaced": 90,
+          "playerRank": 27,
+          "kills": 9,
+          "deaths": 295,
+          "kdRatio": 0.030508474576271188
+        },
+        {
+          "username": "Emin2010",
+          "rank": 14,
           "minesPlaced": 82,
           "playerRank": 27,
           "kills": 33,
@@ -596,12 +614,21 @@
         },
         {
           "username": "Petrika",
-          "rank": 14,
+          "rank": 15,
           "minesPlaced": 28,
           "playerRank": 27,
           "kills": 22,
           "deaths": 48,
           "kdRatio": 0.4583333333333333
+        },
+        {
+          "username": "Adam",
+          "rank": 16,
+          "minesPlaced": 2,
+          "playerRank": 27,
+          "kills": 0,
+          "deaths": 1,
+          "kdRatio": 0.0
         }
       ],
       "weekStart": "2026-12-14",
