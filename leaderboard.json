@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T22:00:00.813+00:00",
+  "updatedAt": "2026-12-18T23:00:00.868+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -53,7 +53,7 @@
         {
           "username": "Angel",
           "rank": 6,
-          "minesPlaced": 148652,
+          "minesPlaced": 152529,
           "playerRank": 27,
           "kills": 167,
           "deaths": 263,
@@ -296,11 +296,11 @@
         {
           "username": "Juliet",
           "rank": 33,
-          "minesPlaced": 5651,
-          "playerRank": 1,
+          "minesPlaced": 5686,
+          "playerRank": 31,
           "kills": 3,
-          "deaths": 108,
-          "kdRatio": 0.027777777777777776
+          "deaths": 111,
+          "kdRatio": 0.02702702702702703
         },
         {
           "username": "aaa",
@@ -550,8 +550,17 @@
           "kdRatio": 0.024390243902439025
         },
         {
-          "username": "Christmas",
+          "username": "Angel",
           "rank": 8,
+          "minesPlaced": 4047,
+          "playerRank": 27,
+          "kills": 167,
+          "deaths": 263,
+          "kdRatio": 0.6349809885931559
+        },
+        {
+          "username": "Christmas",
+          "rank": 9,
           "minesPlaced": 2944,
           "playerRank": 528,
           "kills": 9,
@@ -560,7 +569,7 @@
         },
         {
           "username": "M16",
-          "rank": 9,
+          "rank": 10,
           "minesPlaced": 1733,
           "playerRank": 47,
           "kills": 0,
@@ -569,7 +578,7 @@
         },
         {
           "username": "Owner",
-          "rank": 10,
+          "rank": 11,
           "minesPlaced": 1100,
           "playerRank": 27,
           "kills": 106,
@@ -578,21 +587,12 @@
         },
         {
           "username": "Romeo",
-          "rank": 11,
+          "rank": 12,
           "minesPlaced": 738,
           "playerRank": 27,
           "kills": 0,
           "deaths": 70,
           "kdRatio": 0.0
-        },
-        {
-          "username": "Angel",
-          "rank": 12,
-          "minesPlaced": 169,
-          "playerRank": 27,
-          "kills": 167,
-          "deaths": 263,
-          "kdRatio": 0.6349809885931559
         },
         {
           "username": "Ghost",
@@ -613,8 +613,17 @@
           "kdRatio": 0.3142857142857143
         },
         {
-          "username": "Petrika",
+          "username": "Juliet",
           "rank": 15,
+          "minesPlaced": 35,
+          "playerRank": 31,
+          "kills": 3,
+          "deaths": 111,
+          "kdRatio": 0.02702702702702703
+        },
+        {
+          "username": "Petrika",
+          "rank": 16,
           "minesPlaced": 28,
           "playerRank": 27,
           "kills": 22,
@@ -623,7 +632,7 @@
         },
         {
           "username": "Adam",
-          "rank": 16,
+          "rank": 17,
           "minesPlaced": 2,
           "playerRank": 27,
           "kills": 0,
