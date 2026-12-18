@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T14:00:00.714+00:00",
+  "updatedAt": "2026-12-18T15:00:00.724+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -53,11 +53,11 @@
         {
           "username": "Angel",
           "rank": 6,
-          "minesPlaced": 148493,
+          "minesPlaced": 148652,
           "playerRank": 27,
           "kills": 167,
-          "deaths": 261,
-          "kdRatio": 0.6398467432950191
+          "deaths": 263,
+          "kdRatio": 0.6349809885931559
         },
         {
           "username": "Devil",
@@ -341,11 +341,11 @@
         {
           "username": "KOA_control",
           "rank": 38,
-          "minesPlaced": 2236,
+          "minesPlaced": 2237,
           "playerRank": 27,
           "kills": 1,
-          "deaths": 10,
-          "kdRatio": 0.1
+          "deaths": 16,
+          "kdRatio": 0.0625
         },
         {
           "username": "M16",
@@ -543,11 +543,11 @@
         {
           "username": "KOA_control",
           "rank": 8,
-          "minesPlaced": 2236,
+          "minesPlaced": 2237,
           "playerRank": 27,
           "kills": 1,
-          "deaths": 10,
-          "kdRatio": 0.1
+          "deaths": 16,
+          "kdRatio": 0.0625
         },
         {
           "username": "M16",
@@ -577,8 +577,17 @@
           "kdRatio": 0.0
         },
         {
-          "username": "Emin2010",
+          "username": "Angel",
           "rank": 12,
+          "minesPlaced": 169,
+          "playerRank": 27,
+          "kills": 167,
+          "deaths": 263,
+          "kdRatio": 0.6349809885931559
+        },
+        {
+          "username": "Emin2010",
+          "rank": 13,
           "minesPlaced": 82,
           "playerRank": 27,
           "kills": 33,
@@ -587,21 +596,12 @@
         },
         {
           "username": "Petrika",
-          "rank": 13,
+          "rank": 14,
           "minesPlaced": 28,
           "playerRank": 27,
           "kills": 22,
           "deaths": 48,
           "kdRatio": 0.4583333333333333
-        },
-        {
-          "username": "Angel",
-          "rank": 14,
-          "minesPlaced": 10,
-          "playerRank": 27,
-          "kills": 167,
-          "deaths": 261,
-          "kdRatio": 0.6398467432950191
         }
       ],
       "weekStart": "2026-12-14",
