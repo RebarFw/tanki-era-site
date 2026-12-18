@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T23:00:00.732+00:00",
+  "updatedAt": "2026-12-18T00:00:00.757+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -44,7 +44,7 @@
         {
           "username": "Owner",
           "rank": 5,
-          "minesPlaced": 202933,
+          "minesPlaced": 204033,
           "playerRank": 27,
           "kills": 106,
           "deaths": 147,
@@ -550,8 +550,17 @@
           "kdRatio": 0.0
         },
         {
-          "username": "Romeo",
+          "username": "Owner",
           "rank": 9,
+          "minesPlaced": 1100,
+          "playerRank": 27,
+          "kills": 106,
+          "deaths": 147,
+          "kdRatio": 0.7210884353741497
+        },
+        {
+          "username": "Romeo",
+          "rank": 10,
           "minesPlaced": 738,
           "playerRank": 27,
           "kills": 0,
@@ -560,7 +569,7 @@
         },
         {
           "username": "Emin2010",
-          "rank": 10,
+          "rank": 11,
           "minesPlaced": 82,
           "playerRank": 27,
           "kills": 33,
@@ -569,7 +578,7 @@
         },
         {
           "username": "Christmas",
-          "rank": 11,
+          "rank": 12,
           "minesPlaced": 39,
           "playerRank": 528,
           "kills": 1,
@@ -578,7 +587,7 @@
         },
         {
           "username": "Petrika",
-          "rank": 12,
+          "rank": 13,
           "minesPlaced": 28,
           "playerRank": 27,
           "kills": 22,
@@ -587,7 +596,7 @@
         },
         {
           "username": "Angel",
-          "rank": 13,
+          "rank": 14,
           "minesPlaced": 10,
           "playerRank": 27,
           "kills": 167,
