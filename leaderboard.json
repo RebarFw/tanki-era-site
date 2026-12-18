@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T17:00:00.407+00:00",
+  "updatedAt": "2026-12-18T18:00:00.685+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -182,8 +182,8 @@
           "minesPlaced": 24542,
           "playerRank": 27,
           "kills": 9,
-          "deaths": 295,
-          "kdRatio": 0.030508474576271188
+          "deaths": 296,
+          "kdRatio": 0.030405405405405407
         },
         {
           "username": "Lex",
@@ -600,8 +600,8 @@
           "minesPlaced": 90,
           "playerRank": 27,
           "kills": 9,
-          "deaths": 295,
-          "kdRatio": 0.030508474576271188
+          "deaths": 296,
+          "kdRatio": 0.030405405405405407
         },
         {
           "username": "Emin2010",
