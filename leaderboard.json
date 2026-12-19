@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T12:00:00.712+00:00",
+  "updatedAt": "2026-12-19T13:00:00.741+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -132,8 +132,17 @@
           "kdRatio": 0.2413793103448276
         },
         {
-          "username": "Die",
+          "username": "Lex",
           "rank": 15,
+          "minesPlaced": 42099,
+          "playerRank": 27,
+          "kills": 18,
+          "deaths": 40,
+          "kdRatio": 0.45
+        },
+        {
+          "username": "Die",
+          "rank": 16,
           "minesPlaced": 41669,
           "playerRank": 27,
           "kills": 126,
@@ -142,21 +151,12 @@
         },
         {
           "username": "Cry",
-          "rank": 16,
+          "rank": 17,
           "minesPlaced": 32462,
           "playerRank": 27,
           "kills": 2,
           "deaths": 6,
           "kdRatio": 0.3333333333333333
-        },
-        {
-          "username": "Lex",
-          "rank": 17,
-          "minesPlaced": 28848,
-          "playerRank": 27,
-          "kills": 18,
-          "deaths": 38,
-          "kdRatio": 0.47368421052631576
         },
         {
           "username": "Astra",
@@ -543,11 +543,11 @@
         {
           "username": "Lex",
           "rank": 7,
-          "minesPlaced": 8544,
+          "minesPlaced": 21795,
           "playerRank": 27,
           "kills": 18,
-          "deaths": 38,
-          "kdRatio": 0.47368421052631576
+          "deaths": 40,
+          "kdRatio": 0.45
         },
         {
           "username": "KOA_control",
