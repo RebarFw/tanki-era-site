@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T07:00:00.840+00:00",
+  "updatedAt": "2026-12-19T08:00:00.787+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -8,11 +8,11 @@
         {
           "username": "LoveSick",
           "rank": 1,
-          "minesPlaced": 827688,
+          "minesPlaced": 856239,
           "playerRank": 27,
           "kills": 451,
-          "deaths": 621,
-          "kdRatio": 0.7262479871175523
+          "deaths": 624,
+          "kdRatio": 0.7227564102564102
         },
         {
           "username": "Love",
@@ -35,7 +35,7 @@
         {
           "username": "BMW",
           "rank": 4,
-          "minesPlaced": 224866,
+          "minesPlaced": 227230,
           "playerRank": 27,
           "kills": 14,
           "deaths": 51,
@@ -489,11 +489,11 @@
         {
           "username": "LoveSick",
           "rank": 1,
-          "minesPlaced": 365252,
+          "minesPlaced": 393803,
           "playerRank": 27,
           "kills": 451,
-          "deaths": 621,
-          "kdRatio": 0.7262479871175523
+          "deaths": 624,
+          "kdRatio": 0.7227564102564102
         },
         {
           "username": "Love",
@@ -525,7 +525,7 @@
         {
           "username": "BMW",
           "rank": 5,
-          "minesPlaced": 31773,
+          "minesPlaced": 34136,
           "playerRank": 27,
           "kills": 14,
           "deaths": 51,
