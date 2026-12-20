@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T10:00:00.785+00:00",
+  "updatedAt": "2026-12-20T11:00:00.730+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -8,11 +8,11 @@
         {
           "username": "LoveSick",
           "rank": 1,
-          "minesPlaced": 1014535,
+          "minesPlaced": 1031479,
           "playerRank": 38,
           "kills": 451,
-          "deaths": 638,
-          "kdRatio": 0.7068965517241379
+          "deaths": 639,
+          "kdRatio": 0.7057902973395931
         },
         {
           "username": "Love",
@@ -53,11 +53,11 @@
         {
           "username": "Angel",
           "rank": 6,
-          "minesPlaced": 153466,
+          "minesPlaced": 154975,
           "playerRank": 27,
           "kills": 167,
-          "deaths": 263,
-          "kdRatio": 0.6349809885931559
+          "deaths": 265,
+          "kdRatio": 0.630188679245283
         },
         {
           "username": "Sexy",
@@ -161,11 +161,11 @@
         {
           "username": "KOA_control",
           "rank": 18,
-          "minesPlaced": 39362,
+          "minesPlaced": 39611,
           "playerRank": 27,
           "kills": 16,
-          "deaths": 50,
-          "kdRatio": 0.32
+          "deaths": 51,
+          "kdRatio": 0.3137254901960784
         },
         {
           "username": "Cry",
@@ -489,11 +489,11 @@
         {
           "username": "LoveSick",
           "rank": 1,
-          "minesPlaced": 552098,
+          "minesPlaced": 569042,
           "playerRank": 38,
           "kills": 451,
-          "deaths": 638,
-          "kdRatio": 0.7068965517241379
+          "deaths": 639,
+          "kdRatio": 0.7057902973395931
         },
         {
           "username": "Love",
@@ -552,11 +552,11 @@
         {
           "username": "KOA_control",
           "rank": 8,
-          "minesPlaced": 39362,
+          "minesPlaced": 39611,
           "playerRank": 27,
           "kills": 16,
-          "deaths": 50,
-          "kdRatio": 0.32
+          "deaths": 51,
+          "kdRatio": 0.3137254901960784
         },
         {
           "username": "BMW",
@@ -588,11 +588,11 @@
         {
           "username": "Angel",
           "rank": 12,
-          "minesPlaced": 4983,
+          "minesPlaced": 6492,
           "playerRank": 27,
           "kills": 167,
-          "deaths": 263,
-          "kdRatio": 0.6349809885931559
+          "deaths": 265,
+          "kdRatio": 0.630188679245283
         },
         {
           "username": "Christmas",
