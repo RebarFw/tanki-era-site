@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T20:00:00.699+00:00",
+  "updatedAt": "2026-12-20T21:00:00.680+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -17,7 +17,7 @@
         {
           "username": "Love",
           "rank": 2,
-          "minesPlaced": 816567,
+          "minesPlaced": 829891,
           "playerRank": 27,
           "kills": 297,
           "deaths": 151,
@@ -206,7 +206,7 @@
         {
           "username": "Ghost",
           "rank": 23,
-          "minesPlaced": 24703,
+          "minesPlaced": 27020,
           "playerRank": 27,
           "kills": 9,
           "deaths": 297,
@@ -498,7 +498,7 @@
         {
           "username": "Love",
           "rank": 2,
-          "minesPlaced": 184963,
+          "minesPlaced": 198287,
           "playerRank": 27,
           "kills": 297,
           "deaths": 151,
@@ -604,8 +604,17 @@
           "kdRatio": 0.7114093959731543
         },
         {
-          "username": "M16",
+          "username": "Ghost",
           "rank": 14,
+          "minesPlaced": 2568,
+          "playerRank": 27,
+          "kills": 9,
+          "deaths": 297,
+          "kdRatio": 0.030303030303030304
+        },
+        {
+          "username": "M16",
+          "rank": 15,
           "minesPlaced": 1733,
           "playerRank": 47,
           "kills": 0,
@@ -614,21 +623,12 @@
         },
         {
           "username": "Romeo",
-          "rank": 15,
+          "rank": 16,
           "minesPlaced": 738,
           "playerRank": 27,
           "kills": 0,
           "deaths": 70,
           "kdRatio": 0.0
-        },
-        {
-          "username": "Ghost",
-          "rank": 16,
-          "minesPlaced": 251,
-          "playerRank": 27,
-          "kills": 9,
-          "deaths": 297,
-          "kdRatio": 0.030303030303030304
         },
         {
           "username": "Emin2010",
