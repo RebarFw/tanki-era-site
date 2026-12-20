@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T13:00:00.717+00:00",
+  "updatedAt": "2026-12-20T14:00:00.760+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -8,7 +8,7 @@
         {
           "username": "LoveSick",
           "rank": 1,
-          "minesPlaced": 1086874,
+          "minesPlaced": 1088996,
           "playerRank": 38,
           "kills": 451,
           "deaths": 642,
@@ -114,22 +114,22 @@
           "kdRatio": 1.3614457831325302
         },
         {
-          "username": "Monkey",
+          "username": "None",
           "rank": 13,
+          "minesPlaced": 55781,
+          "playerRank": 27,
+          "kills": 0,
+          "deaths": 17,
+          "kdRatio": 0.0
+        },
+        {
+          "username": "Monkey",
+          "rank": 14,
           "minesPlaced": 55613,
           "playerRank": 27,
           "kills": 40,
           "deaths": 75,
           "kdRatio": 0.5333333333333333
-        },
-        {
-          "username": "None",
-          "rank": 14,
-          "minesPlaced": 55426,
-          "playerRank": 27,
-          "kills": 0,
-          "deaths": 16,
-          "kdRatio": 0.0
         },
         {
           "username": "000",
@@ -278,7 +278,7 @@
         {
           "username": "Christmas",
           "rank": 31,
-          "minesPlaced": 6636,
+          "minesPlaced": 8695,
           "playerRank": 528,
           "kills": 9,
           "deaths": 32,
@@ -489,7 +489,7 @@
         {
           "username": "LoveSick",
           "rank": 1,
-          "minesPlaced": 624438,
+          "minesPlaced": 626559,
           "playerRank": 38,
           "kills": 451,
           "deaths": 642,
@@ -534,10 +534,10 @@
         {
           "username": "None",
           "rank": 6,
-          "minesPlaced": 54244,
+          "minesPlaced": 54599,
           "playerRank": 27,
           "kills": 0,
-          "deaths": 16,
+          "deaths": 17,
           "kdRatio": 0.0
         },
         {
@@ -577,22 +577,22 @@
           "kdRatio": 0.664
         },
         {
-          "username": "Owner",
+          "username": "Christmas",
           "rank": 11,
+          "minesPlaced": 8695,
+          "playerRank": 528,
+          "kills": 9,
+          "deaths": 32,
+          "kdRatio": 0.28125
+        },
+        {
+          "username": "Owner",
+          "rank": 12,
           "minesPlaced": 6807,
           "playerRank": 27,
           "kills": 106,
           "deaths": 149,
           "kdRatio": 0.7114093959731543
-        },
-        {
-          "username": "Christmas",
-          "rank": 12,
-          "minesPlaced": 6636,
-          "playerRank": 528,
-          "kills": 9,
-          "deaths": 32,
-          "kdRatio": 0.28125
         },
         {
           "username": "Angel",
