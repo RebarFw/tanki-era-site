@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T03:00:00.673+00:00",
+  "updatedAt": "2026-12-20T04:00:00.756+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -17,7 +17,7 @@
         {
           "username": "Love",
           "rank": 2,
-          "minesPlaced": 758980,
+          "minesPlaced": 791914,
           "playerRank": 27,
           "kills": 293,
           "deaths": 151,
@@ -498,7 +498,7 @@
         {
           "username": "Love",
           "rank": 2,
-          "minesPlaced": 127377,
+          "minesPlaced": 160311,
           "playerRank": 27,
           "kills": 293,
           "deaths": 151,
