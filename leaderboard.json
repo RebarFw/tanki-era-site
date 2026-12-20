@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T12:00:00.792+00:00",
+  "updatedAt": "2026-12-20T13:00:00.717+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -8,7 +8,7 @@
         {
           "username": "LoveSick",
           "rank": 1,
-          "minesPlaced": 1059775,
+          "minesPlaced": 1086874,
           "playerRank": 38,
           "kills": 451,
           "deaths": 642,
@@ -26,7 +26,7 @@
         {
           "username": "Lukas",
           "rank": 3,
-          "minesPlaced": 475052,
+          "minesPlaced": 488324,
           "playerRank": 27,
           "kills": 167,
           "deaths": 145,
@@ -276,8 +276,17 @@
           "kdRatio": 0.25
         },
         {
-          "username": "Damon",
+          "username": "Christmas",
           "rank": 31,
+          "minesPlaced": 6636,
+          "playerRank": 528,
+          "kills": 9,
+          "deaths": 32,
+          "kdRatio": 0.28125
+        },
+        {
+          "username": "Damon",
+          "rank": 32,
           "minesPlaced": 6455,
           "playerRank": 27,
           "kills": 6,
@@ -286,7 +295,7 @@
         },
         {
           "username": "Sol6.1",
-          "rank": 32,
+          "rank": 33,
           "minesPlaced": 6118,
           "playerRank": 31,
           "kills": 52,
@@ -295,7 +304,7 @@
         },
         {
           "username": "999",
-          "rank": 33,
+          "rank": 34,
           "minesPlaced": 6059,
           "playerRank": 27,
           "kills": 8,
@@ -304,7 +313,7 @@
         },
         {
           "username": "Juliet",
-          "rank": 34,
+          "rank": 35,
           "minesPlaced": 5705,
           "playerRank": 31,
           "kills": 3,
@@ -313,7 +322,7 @@
         },
         {
           "username": "aaa",
-          "rank": 35,
+          "rank": 36,
           "minesPlaced": 5214,
           "playerRank": 27,
           "kills": 11,
@@ -322,7 +331,7 @@
         },
         {
           "username": "marble",
-          "rank": 36,
+          "rank": 37,
           "minesPlaced": 4749,
           "playerRank": 27,
           "kills": 4,
@@ -331,7 +340,7 @@
         },
         {
           "username": "M0riArtI",
-          "rank": 37,
+          "rank": 38,
           "minesPlaced": 3245,
           "playerRank": 27,
           "kills": 9,
@@ -340,21 +349,12 @@
         },
         {
           "username": "Nothing",
-          "rank": 38,
+          "rank": 39,
           "minesPlaced": 2996,
           "playerRank": 27,
           "kills": 2,
           "deaths": 11,
           "kdRatio": 0.18181818181818182
-        },
-        {
-          "username": "Christmas",
-          "rank": 39,
-          "minesPlaced": 2944,
-          "playerRank": 528,
-          "kills": 9,
-          "deaths": 32,
-          "kdRatio": 0.28125
         },
         {
           "username": "M16",
@@ -489,7 +489,7 @@
         {
           "username": "LoveSick",
           "rank": 1,
-          "minesPlaced": 597339,
+          "minesPlaced": 624438,
           "playerRank": 38,
           "kills": 451,
           "deaths": 642,
@@ -507,7 +507,7 @@
         {
           "username": "Lukas",
           "rank": 3,
-          "minesPlaced": 108467,
+          "minesPlaced": 121738,
           "playerRank": 27,
           "kills": 167,
           "deaths": 145,
@@ -586,22 +586,22 @@
           "kdRatio": 0.7114093959731543
         },
         {
-          "username": "Angel",
+          "username": "Christmas",
           "rank": 12,
+          "minesPlaced": 6636,
+          "playerRank": 528,
+          "kills": 9,
+          "deaths": 32,
+          "kdRatio": 0.28125
+        },
+        {
+          "username": "Angel",
+          "rank": 13,
           "minesPlaced": 6492,
           "playerRank": 27,
           "kills": 167,
           "deaths": 265,
           "kdRatio": 0.630188679245283
-        },
-        {
-          "username": "Christmas",
-          "rank": 13,
-          "minesPlaced": 2944,
-          "playerRank": 528,
-          "kills": 9,
-          "deaths": 32,
-          "kdRatio": 0.28125
         },
         {
           "username": "M16",
