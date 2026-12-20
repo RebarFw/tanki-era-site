@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T18:00:00.721+00:00",
+  "updatedAt": "2026-12-20T19:00:00.739+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -8,11 +8,11 @@
         {
           "username": "LoveSick",
           "rank": 1,
-          "minesPlaced": 1098361,
+          "minesPlaced": 1113767,
           "playerRank": 38,
           "kills": 455,
-          "deaths": 643,
-          "kdRatio": 0.7076205287713841
+          "deaths": 644,
+          "kdRatio": 0.7065217391304348
         },
         {
           "username": "Love",
@@ -53,11 +53,11 @@
         {
           "username": "Angel",
           "rank": 6,
-          "minesPlaced": 159697,
+          "minesPlaced": 160365,
           "playerRank": 27,
           "kills": 172,
-          "deaths": 266,
-          "kdRatio": 0.6466165413533834
+          "deaths": 268,
+          "kdRatio": 0.6417910447761194
         },
         {
           "username": "Sexy",
@@ -78,8 +78,17 @@
           "kdRatio": 0.46511627906976744
         },
         {
-          "username": "LIGHT-IN-THE-DARK",
+          "username": "Lex",
           "rank": 9,
+          "minesPlaced": 116814,
+          "playerRank": 27,
+          "kills": 36,
+          "deaths": 97,
+          "kdRatio": 0.3711340206185567
+        },
+        {
+          "username": "LIGHT-IN-THE-DARK",
+          "rank": 10,
           "minesPlaced": 108039,
           "playerRank": 27,
           "kills": 55,
@@ -88,7 +97,7 @@
         },
         {
           "username": "King",
-          "rank": 10,
+          "rank": 11,
           "minesPlaced": 105435,
           "playerRank": 27,
           "kills": 83,
@@ -96,31 +105,22 @@
           "kdRatio": 0.664
         },
         {
-          "username": "Lex",
-          "rank": 11,
-          "minesPlaced": 95609,
+          "username": "KOA_control",
+          "rank": 12,
+          "minesPlaced": 82483,
           "playerRank": 27,
-          "kills": 27,
-          "deaths": 92,
-          "kdRatio": 0.29347826086956524
+          "kills": 24,
+          "deaths": 65,
+          "kdRatio": 0.36923076923076925
         },
         {
           "username": "ddd",
-          "rank": 12,
+          "rank": 13,
           "minesPlaced": 77880,
           "playerRank": 27,
           "kills": 113,
           "deaths": 83,
           "kdRatio": 1.3614457831325302
-        },
-        {
-          "username": "KOA_control",
-          "rank": 13,
-          "minesPlaced": 64421,
-          "playerRank": 27,
-          "kills": 22,
-          "deaths": 55,
-          "kdRatio": 0.4
         },
         {
           "username": "None",
@@ -489,11 +489,11 @@
         {
           "username": "LoveSick",
           "rank": 1,
-          "minesPlaced": 635924,
+          "minesPlaced": 651330,
           "playerRank": 38,
           "kills": 455,
-          "deaths": 643,
-          "kdRatio": 0.7076205287713841
+          "deaths": 644,
+          "kdRatio": 0.7065217391304348
         },
         {
           "username": "Love",
@@ -516,20 +516,20 @@
         {
           "username": "Lex",
           "rank": 4,
-          "minesPlaced": 75306,
+          "minesPlaced": 96511,
           "playerRank": 27,
-          "kills": 27,
-          "deaths": 92,
-          "kdRatio": 0.29347826086956524
+          "kills": 36,
+          "deaths": 97,
+          "kdRatio": 0.3711340206185567
         },
         {
           "username": "KOA_control",
           "rank": 5,
-          "minesPlaced": 64421,
+          "minesPlaced": 82483,
           "playerRank": 27,
-          "kills": 22,
-          "deaths": 55,
-          "kdRatio": 0.4
+          "kills": 24,
+          "deaths": 65,
+          "kdRatio": 0.36923076923076925
         },
         {
           "username": "LIGHT-IN-THE-DARK",
@@ -579,11 +579,11 @@
         {
           "username": "Angel",
           "rank": 11,
-          "minesPlaced": 11214,
+          "minesPlaced": 11882,
           "playerRank": 27,
           "kills": 172,
-          "deaths": 266,
-          "kdRatio": 0.6466165413533834
+          "deaths": 268,
+          "kdRatio": 0.6417910447761194
         },
         {
           "username": "Christmas",
