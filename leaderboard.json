@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T14:00:00.741+00:00",
+  "updatedAt": "2026-12-21T15:00:00.717+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -17,7 +17,7 @@
         {
           "username": "Love",
           "rank": 2,
-          "minesPlaced": 840029,
+          "minesPlaced": 850620,
           "playerRank": 27,
           "kills": 297,
           "deaths": 152,
@@ -87,22 +87,22 @@
           "kdRatio": 0.39
         },
         {
-          "username": "King",
+          "username": "LIGHT-IN-THE-DARK",
           "rank": 10,
+          "minesPlaced": 118236,
+          "playerRank": 27,
+          "kills": 55,
+          "deaths": 169,
+          "kdRatio": 0.3254437869822485
+        },
+        {
+          "username": "King",
+          "rank": 11,
           "minesPlaced": 118075,
           "playerRank": 27,
           "kills": 84,
           "deaths": 128,
           "kdRatio": 0.65625
-        },
-        {
-          "username": "LIGHT-IN-THE-DARK",
-          "rank": 11,
-          "minesPlaced": 115383,
-          "playerRank": 27,
-          "kills": 55,
-          "deaths": 167,
-          "kdRatio": 0.32934131736526945
         },
         {
           "username": "KOA_control",
@@ -514,8 +514,17 @@
           "kdRatio": 0.65625
         },
         {
-          "username": "KOA_control",
+          "username": "Love",
           "rank": 4,
+          "minesPlaced": 10591,
+          "playerRank": 27,
+          "kills": 297,
+          "deaths": 152,
+          "kdRatio": 1.9539473684210527
+        },
+        {
+          "username": "KOA_control",
+          "rank": 5,
           "minesPlaced": 7189,
           "playerRank": 27,
           "kills": 24,
@@ -524,12 +533,12 @@
         },
         {
           "username": "LIGHT-IN-THE-DARK",
-          "rank": 5,
-          "minesPlaced": 2666,
+          "rank": 6,
+          "minesPlaced": 5519,
           "playerRank": 27,
           "kills": 55,
-          "deaths": 167,
-          "kdRatio": 0.32934131736526945
+          "deaths": 169,
+          "kdRatio": 0.3254437869822485
         }
       ],
       "weekStart": "2026-12-21",
