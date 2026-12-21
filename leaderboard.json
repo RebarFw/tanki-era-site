@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T10:00:00.687+00:00",
+  "updatedAt": "2026-12-21T11:00:00.696+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -107,7 +107,7 @@
         {
           "username": "KOA_control",
           "rank": 12,
-          "minesPlaced": 85710,
+          "minesPlaced": 86412,
           "playerRank": 27,
           "kills": 24,
           "deaths": 68,
@@ -485,7 +485,17 @@
       ]
     },
     "weekly": {
-      "entries": [],
+      "entries": [
+        {
+          "username": "KOA_control",
+          "rank": 1,
+          "minesPlaced": 702,
+          "playerRank": 27,
+          "kills": 24,
+          "deaths": 68,
+          "kdRatio": 0.35294117647058826
+        }
+      ],
       "weekStart": "2026-12-21",
       "weekEnds": "2026-12-27",
       "resetsAt": 1798416000000
