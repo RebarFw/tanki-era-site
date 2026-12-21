@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T11:00:00.696+00:00",
+  "updatedAt": "2026-12-21T12:00:00.723+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -62,7 +62,7 @@
         {
           "username": "Sexy",
           "rank": 7,
-          "minesPlaced": 127818,
+          "minesPlaced": 133471,
           "playerRank": 48,
           "kills": 95,
           "deaths": 98,
@@ -89,11 +89,11 @@
         {
           "username": "LIGHT-IN-THE-DARK",
           "rank": 10,
-          "minesPlaced": 112717,
+          "minesPlaced": 115383,
           "playerRank": 27,
           "kills": 55,
-          "deaths": 166,
-          "kdRatio": 0.3313253012048193
+          "deaths": 167,
+          "kdRatio": 0.32934131736526945
         },
         {
           "username": "King",
@@ -107,7 +107,7 @@
         {
           "username": "KOA_control",
           "rank": 12,
-          "minesPlaced": 86412,
+          "minesPlaced": 92899,
           "playerRank": 27,
           "kills": 24,
           "deaths": 68,
@@ -489,11 +489,29 @@
         {
           "username": "KOA_control",
           "rank": 1,
-          "minesPlaced": 702,
+          "minesPlaced": 7189,
           "playerRank": 27,
           "kills": 24,
           "deaths": 68,
           "kdRatio": 0.35294117647058826
+        },
+        {
+          "username": "Sexy",
+          "rank": 2,
+          "minesPlaced": 5653,
+          "playerRank": 48,
+          "kills": 95,
+          "deaths": 98,
+          "kdRatio": 0.9693877551020408
+        },
+        {
+          "username": "LIGHT-IN-THE-DARK",
+          "rank": 3,
+          "minesPlaced": 2666,
+          "playerRank": 27,
+          "kills": 55,
+          "deaths": 167,
+          "kdRatio": 0.32934131736526945
         }
       ],
       "weekStart": "2026-12-21",
