@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T19:00:00.736+00:00",
+  "updatedAt": "2026-12-21T20:00:00.792+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -17,7 +17,7 @@
         {
           "username": "Love",
           "rank": 2,
-          "minesPlaced": 898107,
+          "minesPlaced": 900336,
           "playerRank": 27,
           "kills": 297,
           "deaths": 156,
@@ -89,7 +89,7 @@
         {
           "username": "KOA_control",
           "rank": 10,
-          "minesPlaced": 121931,
+          "minesPlaced": 121942,
           "playerRank": 27,
           "kills": 24,
           "deaths": 72,
@@ -411,8 +411,17 @@
           "kdRatio": 0.14285714285714285
         },
         {
-          "username": "Hi",
+          "username": "layzz",
           "rank": 46,
+          "minesPlaced": 154,
+          "playerRank": 27,
+          "kills": 0,
+          "deaths": 0,
+          "kdRatio": 0.0
+        },
+        {
+          "username": "Hi",
+          "rank": 47,
           "minesPlaced": 147,
           "playerRank": 27,
           "kills": 0,
@@ -421,7 +430,7 @@
         },
         {
           "username": "Foxic",
-          "rank": 47,
+          "rank": 48,
           "minesPlaced": 102,
           "playerRank": 27,
           "kills": 3,
@@ -430,7 +439,7 @@
         },
         {
           "username": "IsraelGK-67.72",
-          "rank": 48,
+          "rank": 49,
           "minesPlaced": 97,
           "playerRank": 27,
           "kills": 0,
@@ -439,7 +448,7 @@
         },
         {
           "username": "Claude",
-          "rank": 49,
+          "rank": 50,
           "minesPlaced": 84,
           "playerRank": 31,
           "kills": 0,
@@ -448,7 +457,7 @@
         },
         {
           "username": "test1",
-          "rank": 50,
+          "rank": 51,
           "minesPlaced": 5,
           "playerRank": 27,
           "kills": 0,
@@ -457,7 +466,7 @@
         },
         {
           "username": "Adam",
-          "rank": 51,
+          "rank": 52,
           "minesPlaced": 2,
           "playerRank": 27,
           "kills": 0,
@@ -466,7 +475,7 @@
         },
         {
           "username": "123",
-          "rank": 52,
+          "rank": 53,
           "minesPlaced": 1,
           "playerRank": 27,
           "kills": 0,
@@ -475,7 +484,7 @@
         },
         {
           "username": "Creative",
-          "rank": 53,
+          "rank": 54,
           "minesPlaced": 1,
           "playerRank": 27,
           "kills": 6,
@@ -489,7 +498,7 @@
         {
           "username": "Love",
           "rank": 1,
-          "minesPlaced": 58078,
+          "minesPlaced": 60307,
           "playerRank": 27,
           "kills": 297,
           "deaths": 156,
@@ -498,7 +507,7 @@
         {
           "username": "KOA_control",
           "rank": 2,
-          "minesPlaced": 36222,
+          "minesPlaced": 36232,
           "playerRank": 27,
           "kills": 24,
           "deaths": 72,
@@ -539,6 +548,15 @@
           "kills": 84,
           "deaths": 128,
           "kdRatio": 0.65625
+        },
+        {
+          "username": "layzz",
+          "rank": 7,
+          "minesPlaced": 154,
+          "playerRank": 27,
+          "kills": 0,
+          "deaths": 0,
+          "kdRatio": 0.0
         }
       ],
       "weekStart": "2026-12-21",
