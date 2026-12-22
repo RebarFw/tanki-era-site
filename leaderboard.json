@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T13:00:00.800+00:00",
+  "updatedAt": "2026-12-22T14:00:00.920+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -8,11 +8,11 @@
         {
           "username": "LoveSick",
           "rank": 1,
-          "minesPlaced": 1170402,
+          "minesPlaced": 1173837,
           "playerRank": 38,
           "kills": 458,
-          "deaths": 647,
-          "kdRatio": 0.7078825347758887
+          "deaths": 648,
+          "kdRatio": 0.7067901234567902
         },
         {
           "username": "Love",
@@ -170,7 +170,7 @@
         {
           "username": "Thuggin",
           "rank": 19,
-          "minesPlaced": 37867,
+          "minesPlaced": 40423,
           "playerRank": 27,
           "kills": 3,
           "deaths": 50,
@@ -507,11 +507,11 @@
         {
           "username": "LoveSick",
           "rank": 2,
-          "minesPlaced": 52035,
+          "minesPlaced": 55470,
           "playerRank": 38,
           "kills": 458,
-          "deaths": 647,
-          "kdRatio": 0.7078825347758887
+          "deaths": 648,
+          "kdRatio": 0.7067901234567902
         },
         {
           "username": "KOA_control",
@@ -532,22 +532,22 @@
           "kdRatio": 0.9238095238095239
         },
         {
-          "username": "King",
+          "username": "Thuggin",
           "rank": 5,
+          "minesPlaced": 28776,
+          "playerRank": 27,
+          "kills": 3,
+          "deaths": 50,
+          "kdRatio": 0.06
+        },
+        {
+          "username": "King",
+          "rank": 6,
           "minesPlaced": 27766,
           "playerRank": 27,
           "kills": 84,
           "deaths": 132,
           "kdRatio": 0.6363636363636364
-        },
-        {
-          "username": "Thuggin",
-          "rank": 6,
-          "minesPlaced": 26221,
-          "playerRank": 27,
-          "kills": 3,
-          "deaths": 50,
-          "kdRatio": 0.06
         },
         {
           "username": "LIGHT-IN-THE-DARK",
