@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T06:00:00.698+00:00",
+  "updatedAt": "2026-12-22T07:00:00.811+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -107,7 +107,7 @@
         {
           "username": "King",
           "rank": 12,
-          "minesPlaced": 118075,
+          "minesPlaced": 118918,
           "playerRank": 27,
           "kills": 84,
           "deaths": 128,
@@ -543,7 +543,7 @@
         {
           "username": "King",
           "rank": 6,
-          "minesPlaced": 12640,
+          "minesPlaced": 13483,
           "playerRank": 27,
           "kills": 84,
           "deaths": 128,
