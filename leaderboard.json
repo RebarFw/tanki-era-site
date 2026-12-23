@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T13:00:00.766+00:00",
+  "updatedAt": "2026-12-23T14:00:00.822+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -152,11 +152,11 @@
         {
           "username": "Y.9",
           "rank": 17,
-          "minesPlaced": 44404,
+          "minesPlaced": 46427,
           "playerRank": 27,
           "kills": 7,
-          "deaths": 29,
-          "kdRatio": 0.2413793103448276
+          "deaths": 31,
+          "kdRatio": 0.22580645161290322
         },
         {
           "username": "Thuggin",
@@ -595,8 +595,17 @@
           "kdRatio": 0.4
         },
         {
-          "username": "Lukas",
+          "username": "Y.9",
           "rank": 11,
+          "minesPlaced": 2023,
+          "playerRank": 27,
+          "kills": 7,
+          "deaths": 31,
+          "kdRatio": 0.22580645161290322
+        },
+        {
+          "username": "Lukas",
+          "rank": 12,
           "minesPlaced": 730,
           "playerRank": 27,
           "kills": 167,
@@ -605,7 +614,7 @@
         },
         {
           "username": "Tester",
-          "rank": 12,
+          "rank": 13,
           "minesPlaced": 632,
           "playerRank": 27,
           "kills": 1,
@@ -614,7 +623,7 @@
         },
         {
           "username": "layzz",
-          "rank": 13,
+          "rank": 14,
           "minesPlaced": 154,
           "playerRank": 27,
           "kills": 0,
@@ -623,7 +632,7 @@
         },
         {
           "username": "Romeo",
-          "rank": 14,
+          "rank": 15,
           "minesPlaced": 32,
           "playerRank": 27,
           "kills": 0,
