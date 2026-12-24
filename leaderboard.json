@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T22:00:00.728+00:00",
+  "updatedAt": "2026-12-24T23:00:00.826+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -231,22 +231,22 @@
           "kdRatio": 1.7777777777777777
         },
         {
-          "username": "Tibo",
+          "username": "niha",
           "rank": 26,
+          "minesPlaced": 20968,
+          "playerRank": 27,
+          "kills": 0,
+          "deaths": 2,
+          "kdRatio": 0.0
+        },
+        {
+          "username": "Tibo",
+          "rank": 27,
           "minesPlaced": 16646,
           "playerRank": 31,
           "kills": 1,
           "deaths": 17,
           "kdRatio": 0.058823529411764705
-        },
-        {
-          "username": "niha",
-          "rank": 27,
-          "minesPlaced": 15949,
-          "playerRank": 27,
-          "kills": 0,
-          "deaths": 2,
-          "kdRatio": 0.0
         },
         {
           "username": "After",
@@ -633,7 +633,7 @@
         {
           "username": "niha",
           "rank": 13,
-          "minesPlaced": 15949,
+          "minesPlaced": 20968,
           "playerRank": 27,
           "kills": 0,
           "deaths": 2,
