@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T19:00:00.733+00:00",
+  "updatedAt": "2026-12-24T20:00:00.734+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -42,22 +42,22 @@
           "kdRatio": 0.2727272727272727
         },
         {
-          "username": "Owner",
+          "username": "Lex",
           "rank": 5,
+          "minesPlaced": 224667,
+          "playerRank": 27,
+          "kills": 48,
+          "deaths": 120,
+          "kdRatio": 0.4
+        },
+        {
+          "username": "Owner",
+          "rank": 6,
           "minesPlaced": 209740,
           "playerRank": 27,
           "kills": 106,
           "deaths": 149,
           "kdRatio": 0.7114093959731543
-        },
-        {
-          "username": "Lex",
-          "rank": 6,
-          "minesPlaced": 199656,
-          "playerRank": 27,
-          "kills": 48,
-          "deaths": 115,
-          "kdRatio": 0.41739130434782606
         },
         {
           "username": "Angel",
@@ -532,8 +532,17 @@
           "kdRatio": 0.6846038863976084
         },
         {
-          "username": "None",
+          "username": "Lex",
           "rank": 3,
+          "minesPlaced": 105016,
+          "playerRank": 27,
+          "kills": 48,
+          "deaths": 120,
+          "kdRatio": 0.4
+        },
+        {
+          "username": "None",
+          "rank": 4,
           "minesPlaced": 96847,
           "playerRank": 27,
           "kills": 9,
@@ -542,21 +551,12 @@
         },
         {
           "username": "Thuggin",
-          "rank": 4,
+          "rank": 5,
           "minesPlaced": 88194,
           "playerRank": 27,
           "kills": 3,
           "deaths": 57,
           "kdRatio": 0.05263157894736842
-        },
-        {
-          "username": "Lex",
-          "rank": 5,
-          "minesPlaced": 80006,
-          "playerRank": 27,
-          "kills": 48,
-          "deaths": 115,
-          "kdRatio": 0.41739130434782606
         },
         {
           "username": "KOA_control",
