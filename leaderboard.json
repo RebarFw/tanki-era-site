@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T12:00:00.723+00:00",
+  "updatedAt": "2026-12-24T13:00:00.696+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -69,8 +69,17 @@
           "kdRatio": 0.6277372262773723
         },
         {
-          "username": "Sexy",
+          "username": "KOA_control",
           "rank": 8,
+          "minesPlaced": 164063,
+          "playerRank": 27,
+          "kills": 30,
+          "deaths": 102,
+          "kdRatio": 0.29411764705882354
+        },
+        {
+          "username": "Sexy",
+          "rank": 9,
           "minesPlaced": 162762,
           "playerRank": 48,
           "kills": 97,
@@ -78,31 +87,22 @@
           "kdRatio": 0.9238095238095239
         },
         {
-          "username": "KOA_control",
-          "rank": 9,
-          "minesPlaced": 155406,
+          "username": "LIGHT-IN-THE-DARK",
+          "rank": 10,
+          "minesPlaced": 133905,
           "playerRank": 27,
-          "kills": 30,
-          "deaths": 94,
-          "kdRatio": 0.3191489361702128
+          "kills": 55,
+          "deaths": 178,
+          "kdRatio": 0.3089887640449438
         },
         {
           "username": "King",
-          "rank": 10,
+          "rank": 11,
           "minesPlaced": 133201,
           "playerRank": 27,
           "kills": 84,
           "deaths": 132,
           "kdRatio": 0.6363636363636364
-        },
-        {
-          "username": "LIGHT-IN-THE-DARK",
-          "rank": 11,
-          "minesPlaced": 129611,
-          "playerRank": 27,
-          "kills": 55,
-          "deaths": 178,
-          "kdRatio": 0.3089887640449438
         },
         {
           "username": "Devil",
@@ -541,22 +541,22 @@
           "kdRatio": 0.41739130434782606
         },
         {
-          "username": "Thuggin",
+          "username": "KOA_control",
           "rank": 4,
+          "minesPlaced": 78353,
+          "playerRank": 27,
+          "kills": 30,
+          "deaths": 102,
+          "kdRatio": 0.29411764705882354
+        },
+        {
+          "username": "Thuggin",
+          "rank": 5,
           "minesPlaced": 72679,
           "playerRank": 27,
           "kills": 3,
           "deaths": 55,
           "kdRatio": 0.05454545454545454
-        },
-        {
-          "username": "KOA_control",
-          "rank": 5,
-          "minesPlaced": 69696,
-          "playerRank": 27,
-          "kills": 30,
-          "deaths": 94,
-          "kdRatio": 0.3191489361702128
         },
         {
           "username": "None",
@@ -615,7 +615,7 @@
         {
           "username": "LIGHT-IN-THE-DARK",
           "rank": 12,
-          "minesPlaced": 16894,
+          "minesPlaced": 21188,
           "playerRank": 27,
           "kills": 55,
           "deaths": 178,
