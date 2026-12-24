@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T07:00:00.777+00:00",
+  "updatedAt": "2026-12-24T08:00:00.813+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -51,22 +51,22 @@
           "kdRatio": 0.7114093959731543
         },
         {
-          "username": "Angel",
+          "username": "Lex",
           "rank": 6,
+          "minesPlaced": 199345,
+          "playerRank": 27,
+          "kills": 48,
+          "deaths": 115,
+          "kdRatio": 0.41739130434782606
+        },
+        {
+          "username": "Angel",
+          "rank": 7,
           "minesPlaced": 185624,
           "playerRank": 27,
           "kills": 172,
           "deaths": 274,
           "kdRatio": 0.6277372262773723
-        },
-        {
-          "username": "Lex",
-          "rank": 7,
-          "minesPlaced": 179201,
-          "playerRank": 27,
-          "kills": 48,
-          "deaths": 113,
-          "kdRatio": 0.4247787610619469
         },
         {
           "username": "Sexy",
@@ -532,22 +532,22 @@
           "kdRatio": 0.6887218045112782
         },
         {
-          "username": "KOA_control",
+          "username": "Lex",
           "rank": 3,
+          "minesPlaced": 79694,
+          "playerRank": 27,
+          "kills": 48,
+          "deaths": 115,
+          "kdRatio": 0.41739130434782606
+        },
+        {
+          "username": "KOA_control",
+          "rank": 4,
           "minesPlaced": 69696,
           "playerRank": 27,
           "kills": 30,
           "deaths": 93,
           "kdRatio": 0.3225806451612903
-        },
-        {
-          "username": "Lex",
-          "rank": 4,
-          "minesPlaced": 59550,
-          "playerRank": 27,
-          "kills": 48,
-          "deaths": 113,
-          "kdRatio": 0.4247787610619469
         },
         {
           "username": "None",
