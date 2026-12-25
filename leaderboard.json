@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T19:00:00.889+00:00",
+  "updatedAt": "2026-12-25T20:00:00.726+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -71,11 +71,11 @@
         {
           "username": "None",
           "rank": 8,
-          "minesPlaced": 178074,
+          "minesPlaced": 183468,
           "playerRank": 27,
-          "kills": 53,
+          "kills": 69,
           "deaths": 76,
-          "kdRatio": 0.6973684210526315
+          "kdRatio": 0.9078947368421053
         },
         {
           "username": "KOA_control",
@@ -98,11 +98,11 @@
         {
           "username": "LIGHT-IN-THE-DARK",
           "rank": 11,
-          "minesPlaced": 153588,
+          "minesPlaced": 157543,
           "playerRank": 27,
           "kills": 55,
-          "deaths": 198,
-          "kdRatio": 0.2777777777777778
+          "deaths": 216,
+          "kdRatio": 0.25462962962962965
         },
         {
           "username": "King",
@@ -251,11 +251,11 @@
         {
           "username": "After",
           "rank": 28,
-          "minesPlaced": 14832,
+          "minesPlaced": 15765,
           "playerRank": 27,
           "kills": 10,
-          "deaths": 18,
-          "kdRatio": 0.5555555555555556
+          "deaths": 20,
+          "kdRatio": 0.5
         },
         {
           "username": "Haryo",
@@ -543,11 +543,11 @@
         {
           "username": "None",
           "rank": 3,
-          "minesPlaced": 122294,
+          "minesPlaced": 127687,
           "playerRank": 27,
-          "kills": 53,
+          "kills": 69,
           "deaths": 76,
-          "kdRatio": 0.6973684210526315
+          "kdRatio": 0.9078947368421053
         },
         {
           "username": "Lex",
@@ -588,11 +588,11 @@
         {
           "username": "LIGHT-IN-THE-DARK",
           "rank": 8,
-          "minesPlaced": 40871,
+          "minesPlaced": 44826,
           "playerRank": 27,
           "kills": 55,
-          "deaths": 198,
-          "kdRatio": 0.2777777777777778
+          "deaths": 216,
+          "kdRatio": 0.25462962962962965
         },
         {
           "username": "Sexy",
@@ -667,8 +667,17 @@
           "kdRatio": 0.22580645161290322
         },
         {
-          "username": "Lukas",
+          "username": "After",
           "rank": 17,
+          "minesPlaced": 933,
+          "playerRank": 27,
+          "kills": 10,
+          "deaths": 20,
+          "kdRatio": 0.5
+        },
+        {
+          "username": "Lukas",
+          "rank": 18,
           "minesPlaced": 730,
           "playerRank": 27,
           "kills": 167,
@@ -677,7 +686,7 @@
         },
         {
           "username": "Tester",
-          "rank": 18,
+          "rank": 19,
           "minesPlaced": 632,
           "playerRank": 27,
           "kills": 1,
@@ -686,7 +695,7 @@
         },
         {
           "username": "layzz",
-          "rank": 19,
+          "rank": 20,
           "minesPlaced": 154,
           "playerRank": 27,
           "kills": 0,
@@ -695,7 +704,7 @@
         },
         {
           "username": "Romeo",
-          "rank": 20,
+          "rank": 21,
           "minesPlaced": 32,
           "playerRank": 27,
           "kills": 0,
