@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T13:00:00.814+00:00",
+  "updatedAt": "2026-12-25T14:00:00.717+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -233,10 +233,10 @@
         {
           "username": "niha",
           "rank": 26,
-          "minesPlaced": 20968,
+          "minesPlaced": 24020,
           "playerRank": 27,
           "kills": 0,
-          "deaths": 2,
+          "deaths": 4,
           "kdRatio": 0.0
         },
         {
@@ -613,8 +613,17 @@
           "kdRatio": 0.6277372262773723
         },
         {
-          "username": "BMW",
+          "username": "niha",
           "rank": 11,
+          "minesPlaced": 24020,
+          "playerRank": 27,
+          "kills": 0,
+          "deaths": 4,
+          "kdRatio": 0.0
+        },
+        {
+          "username": "BMW",
+          "rank": 12,
           "minesPlaced": 23875,
           "playerRank": 27,
           "kills": 15,
@@ -623,21 +632,12 @@
         },
         {
           "username": "LIGHT-IN-THE-DARK",
-          "rank": 12,
+          "rank": 13,
           "minesPlaced": 21188,
           "playerRank": 27,
           "kills": 55,
           "deaths": 178,
           "kdRatio": 0.3089887640449438
-        },
-        {
-          "username": "niha",
-          "rank": 13,
-          "minesPlaced": 20968,
-          "playerRank": 27,
-          "kills": 0,
-          "deaths": 2,
-          "kdRatio": 0.0
         },
         {
           "username": "marble",
