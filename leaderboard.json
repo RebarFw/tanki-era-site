@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T22:00:00.767+00:00",
+  "updatedAt": "2026-12-25T23:00:00.936+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -44,7 +44,7 @@
         {
           "username": "Lex",
           "rank": 5,
-          "minesPlaced": 226996,
+          "minesPlaced": 231169,
           "playerRank": 27,
           "kills": 48,
           "deaths": 120,
@@ -552,7 +552,7 @@
         {
           "username": "Lex",
           "rank": 4,
-          "minesPlaced": 107345,
+          "minesPlaced": 111518,
           "playerRank": 27,
           "kills": 48,
           "deaths": 120,
