@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T15:00:00.709+00:00",
+  "updatedAt": "2026-12-25T16:00:00.754+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -143,11 +143,11 @@
         {
           "username": "Monkey",
           "rank": 16,
-          "minesPlaced": 55613,
+          "minesPlaced": 67451,
           "playerRank": 27,
           "kills": 40,
-          "deaths": 75,
-          "kdRatio": 0.5333333333333333
+          "deaths": 79,
+          "kdRatio": 0.5063291139240507
         },
         {
           "username": "000",
@@ -640,8 +640,17 @@
           "kdRatio": 0.3089887640449438
         },
         {
-          "username": "marble",
+          "username": "Monkey",
           "rank": 14,
+          "minesPlaced": 11838,
+          "playerRank": 27,
+          "kills": 40,
+          "deaths": 79,
+          "kdRatio": 0.5063291139240507
+        },
+        {
+          "username": "marble",
+          "rank": 15,
           "minesPlaced": 6914,
           "playerRank": 27,
           "kills": 4,
@@ -650,7 +659,7 @@
         },
         {
           "username": "Y.9",
-          "rank": 15,
+          "rank": 16,
           "minesPlaced": 2023,
           "playerRank": 27,
           "kills": 7,
@@ -659,7 +668,7 @@
         },
         {
           "username": "Lukas",
-          "rank": 16,
+          "rank": 17,
           "minesPlaced": 730,
           "playerRank": 27,
           "kills": 167,
@@ -668,7 +677,7 @@
         },
         {
           "username": "Tester",
-          "rank": 17,
+          "rank": 18,
           "minesPlaced": 632,
           "playerRank": 27,
           "kills": 1,
@@ -677,7 +686,7 @@
         },
         {
           "username": "layzz",
-          "rank": 18,
+          "rank": 19,
           "minesPlaced": 154,
           "playerRank": 27,
           "kills": 0,
@@ -686,7 +695,7 @@
         },
         {
           "username": "Romeo",
-          "rank": 19,
+          "rank": 20,
           "minesPlaced": 32,
           "playerRank": 27,
           "kills": 0,
