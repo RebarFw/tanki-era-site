@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T16:00:00.580+00:00",
+  "updatedAt": "2026-12-26T17:00:00.730+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -80,11 +80,11 @@
         {
           "username": "KOA_control",
           "rank": 9,
-          "minesPlaced": 170765,
+          "minesPlaced": 181436,
           "playerRank": 27,
           "kills": 30,
-          "deaths": 105,
-          "kdRatio": 0.2857142857142857
+          "deaths": 106,
+          "kdRatio": 0.2830188679245283
         },
         {
           "username": "Sexy",
@@ -559,22 +559,22 @@
           "kdRatio": 0.4
         },
         {
-          "username": "Thuggin",
+          "username": "KOA_control",
           "rank": 5,
+          "minesPlaced": 95726,
+          "playerRank": 27,
+          "kills": 30,
+          "deaths": 106,
+          "kdRatio": 0.2830188679245283
+        },
+        {
+          "username": "Thuggin",
+          "rank": 6,
           "minesPlaced": 88194,
           "playerRank": 27,
           "kills": 3,
           "deaths": 57,
           "kdRatio": 0.05263157894736842
-        },
-        {
-          "username": "KOA_control",
-          "rank": 6,
-          "minesPlaced": 85056,
-          "playerRank": 27,
-          "kills": 30,
-          "deaths": 105,
-          "kdRatio": 0.2857142857142857
         },
         {
           "username": "Monkey",
