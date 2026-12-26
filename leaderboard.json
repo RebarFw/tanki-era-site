@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T14:00:00.823+00:00",
+  "updatedAt": "2026-12-26T15:00:00.781+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -62,7 +62,7 @@
         {
           "username": "None",
           "rank": 7,
-          "minesPlaced": 190388,
+          "minesPlaced": 194073,
           "playerRank": 27,
           "kills": 69,
           "deaths": 78,
@@ -114,22 +114,22 @@
           "kdRatio": 0.6363636363636364
         },
         {
-          "username": "Devil",
+          "username": "Monkey",
           "rank": 13,
+          "minesPlaced": 127701,
+          "playerRank": 27,
+          "kills": 43,
+          "deaths": 140,
+          "kdRatio": 0.30714285714285716
+        },
+        {
+          "username": "Devil",
+          "rank": 14,
           "minesPlaced": 126556,
           "playerRank": 27,
           "kills": 80,
           "deaths": 172,
           "kdRatio": 0.46511627906976744
-        },
-        {
-          "username": "Monkey",
-          "rank": 14,
-          "minesPlaced": 119950,
-          "playerRank": 27,
-          "kills": 43,
-          "deaths": 138,
-          "kdRatio": 0.3115942028985507
         },
         {
           "username": "Thuggin",
@@ -543,7 +543,7 @@
         {
           "username": "None",
           "rank": 3,
-          "minesPlaced": 134607,
+          "minesPlaced": 138292,
           "playerRank": 27,
           "kills": 69,
           "deaths": 78,
@@ -579,11 +579,11 @@
         {
           "username": "Monkey",
           "rank": 7,
-          "minesPlaced": 64338,
+          "minesPlaced": 72088,
           "playerRank": 27,
           "kills": 43,
-          "deaths": 138,
-          "kdRatio": 0.3115942028985507
+          "deaths": 140,
+          "kdRatio": 0.30714285714285716
         },
         {
           "username": "LIGHT-IN-THE-DARK",
