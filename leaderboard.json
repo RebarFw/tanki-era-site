@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T17:00:00.729+00:00",
+  "updatedAt": "2026-12-27T18:00:00.428+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -8,11 +8,11 @@
         {
           "username": "LoveSick",
           "rank": 1,
-          "minesPlaced": 1399090,
+          "minesPlaced": 1410273,
           "playerRank": 38,
           "kills": 458,
-          "deaths": 697,
-          "kdRatio": 0.6571018651362984
+          "deaths": 701,
+          "kdRatio": 0.6533523537803139
         },
         {
           "username": "Love",
@@ -242,7 +242,7 @@
         {
           "username": "niha",
           "rank": 27,
-          "minesPlaced": 24020,
+          "minesPlaced": 26038,
           "playerRank": 27,
           "kills": 0,
           "deaths": 4,
@@ -534,11 +534,11 @@
         {
           "username": "LoveSick",
           "rank": 2,
-          "minesPlaced": 280723,
+          "minesPlaced": 291906,
           "playerRank": 38,
           "kills": 458,
-          "deaths": 697,
-          "kdRatio": 0.6571018651362984
+          "deaths": 701,
+          "kdRatio": 0.6533523537803139
         },
         {
           "username": "None",
@@ -622,22 +622,22 @@
           "kdRatio": 1.6
         },
         {
-          "username": "Angel",
+          "username": "niha",
           "rank": 12,
+          "minesPlaced": 26038,
+          "playerRank": 27,
+          "kills": 0,
+          "deaths": 4,
+          "kdRatio": 0.0
+        },
+        {
+          "username": "Angel",
+          "rank": 13,
           "minesPlaced": 25259,
           "playerRank": 27,
           "kills": 172,
           "deaths": 274,
           "kdRatio": 0.6277372262773723
-        },
-        {
-          "username": "niha",
-          "rank": 13,
-          "minesPlaced": 24020,
-          "playerRank": 27,
-          "kills": 0,
-          "deaths": 4,
-          "kdRatio": 0.0
         },
         {
           "username": "BMW",
