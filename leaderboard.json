@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T09:00:00.776+00:00",
+  "updatedAt": "2026-12-27T10:00:00.792+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -150,22 +150,22 @@
           "kdRatio": 1.3614457831325302
         },
         {
-          "username": "000",
+          "username": "Y.9",
           "rank": 17,
+          "minesPlaced": 51155,
+          "playerRank": 27,
+          "kills": 7,
+          "deaths": 32,
+          "kdRatio": 0.21875
+        },
+        {
+          "username": "000",
+          "rank": 18,
           "minesPlaced": 48243,
           "playerRank": 27,
           "kills": 50,
           "deaths": 60,
           "kdRatio": 0.8333333333333334
-        },
-        {
-          "username": "Y.9",
-          "rank": 18,
-          "minesPlaced": 46427,
-          "playerRank": 27,
-          "kills": 7,
-          "deaths": 31,
-          "kdRatio": 0.22580645161290322
         },
         {
           "username": "Die",
@@ -660,11 +660,11 @@
         {
           "username": "Y.9",
           "rank": 16,
-          "minesPlaced": 2023,
+          "minesPlaced": 6751,
           "playerRank": 27,
           "kills": 7,
-          "deaths": 31,
-          "kdRatio": 0.22580645161290322
+          "deaths": 32,
+          "kdRatio": 0.21875
         },
         {
           "username": "After",
