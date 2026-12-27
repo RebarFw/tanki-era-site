@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T23:00:00.868+00:00",
+  "updatedAt": "2026-12-27T00:00:00.748+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -224,11 +224,11 @@
         {
           "username": "Ezz",
           "rank": 25,
-          "minesPlaced": 26297,
+          "minesPlaced": 26347,
           "playerRank": 27,
           "kills": 16,
-          "deaths": 9,
-          "kdRatio": 1.7777777777777777
+          "deaths": 10,
+          "kdRatio": 1.6
         },
         {
           "username": "niha",
@@ -615,11 +615,11 @@
         {
           "username": "Ezz",
           "rank": 11,
-          "minesPlaced": 26297,
+          "minesPlaced": 26347,
           "playerRank": 27,
           "kills": 16,
-          "deaths": 9,
-          "kdRatio": 1.7777777777777777
+          "deaths": 10,
+          "kdRatio": 1.6
         },
         {
           "username": "Angel",
