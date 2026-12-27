@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T14:00:00.790+00:00",
+  "updatedAt": "2026-12-27T15:00:00.767+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -17,11 +17,11 @@
         {
           "username": "Love",
           "rank": 2,
-          "minesPlaced": 1261191,
+          "minesPlaced": 1272396,
           "playerRank": 27,
-          "kills": 344,
-          "deaths": 186,
-          "kdRatio": 1.8494623655913978
+          "kills": 345,
+          "deaths": 188,
+          "kdRatio": 1.8351063829787233
         },
         {
           "username": "Lukas",
@@ -204,8 +204,17 @@
           "kdRatio": 0.4583333333333333
         },
         {
-          "username": "StxComp",
+          "username": "After",
           "rank": 23,
+          "minesPlaced": 27385,
+          "playerRank": 27,
+          "kills": 12,
+          "deaths": 24,
+          "kdRatio": 0.5
+        },
+        {
+          "username": "StxComp",
+          "rank": 24,
           "minesPlaced": 27273,
           "playerRank": 27,
           "kills": 5,
@@ -214,7 +223,7 @@
         },
         {
           "username": "Ghost",
-          "rank": 24,
+          "rank": 25,
           "minesPlaced": 27020,
           "playerRank": 27,
           "kills": 9,
@@ -223,7 +232,7 @@
         },
         {
           "username": "Ezz",
-          "rank": 25,
+          "rank": 26,
           "minesPlaced": 26347,
           "playerRank": 27,
           "kills": 16,
@@ -232,21 +241,12 @@
         },
         {
           "username": "niha",
-          "rank": 26,
+          "rank": 27,
           "minesPlaced": 24020,
           "playerRank": 27,
           "kills": 0,
           "deaths": 4,
           "kdRatio": 0.0
-        },
-        {
-          "username": "After",
-          "rank": 27,
-          "minesPlaced": 19701,
-          "playerRank": 27,
-          "kills": 10,
-          "deaths": 22,
-          "kdRatio": 0.45454545454545453
         },
         {
           "username": "Tibo",
@@ -525,11 +525,11 @@
         {
           "username": "Love",
           "rank": 1,
-          "minesPlaced": 421163,
+          "minesPlaced": 432367,
           "playerRank": 27,
-          "kills": 344,
-          "deaths": 186,
-          "kdRatio": 1.8494623655913978
+          "kills": 345,
+          "deaths": 188,
+          "kdRatio": 1.8351063829787233
         },
         {
           "username": "LoveSick",
@@ -649,8 +649,17 @@
           "kdRatio": 0.2727272727272727
         },
         {
-          "username": "marble",
+          "username": "After",
           "rank": 15,
+          "minesPlaced": 12553,
+          "playerRank": 27,
+          "kills": 12,
+          "deaths": 24,
+          "kdRatio": 0.5
+        },
+        {
+          "username": "marble",
+          "rank": 16,
           "minesPlaced": 6914,
           "playerRank": 27,
           "kills": 4,
@@ -659,21 +668,12 @@
         },
         {
           "username": "Y.9",
-          "rank": 16,
+          "rank": 17,
           "minesPlaced": 6751,
           "playerRank": 27,
           "kills": 7,
           "deaths": 32,
           "kdRatio": 0.21875
-        },
-        {
-          "username": "After",
-          "rank": 17,
-          "minesPlaced": 4870,
-          "playerRank": 27,
-          "kills": 10,
-          "deaths": 22,
-          "kdRatio": 0.45454545454545453
         },
         {
           "username": "Lukas",
