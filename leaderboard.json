@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T15:00:01.035+00:00",
+  "updatedAt": "2026-12-28T16:00:01.207+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -51,22 +51,22 @@
           "kdRatio": 0.2727272727272727
         },
         {
-          "username": "Owner",
+          "username": "None",
           "rank": 6,
+          "minesPlaced": 212226,
+          "playerRank": 27,
+          "kills": 69,
+          "deaths": 87,
+          "kdRatio": 0.7931034482758621
+        },
+        {
+          "username": "Owner",
+          "rank": 7,
           "minesPlaced": 209740,
           "playerRank": 27,
           "kills": 106,
           "deaths": 149,
           "kdRatio": 0.7114093959731543
-        },
-        {
-          "username": "None",
-          "rank": 7,
-          "minesPlaced": 208133,
-          "playerRank": 27,
-          "kills": 69,
-          "deaths": 85,
-          "kdRatio": 0.8117647058823529
         },
         {
           "username": "KOA_control",
@@ -559,8 +559,17 @@
           "kdRatio": 0.28205128205128205
         },
         {
-          "username": "ddd",
+          "username": "None",
           "rank": 5,
+          "minesPlaced": 4093,
+          "playerRank": 27,
+          "kills": 69,
+          "deaths": 87,
+          "kdRatio": 0.7931034482758621
+        },
+        {
+          "username": "ddd",
+          "rank": 6,
           "minesPlaced": 1094,
           "playerRank": 27,
           "kills": 113,
@@ -569,7 +578,7 @@
         },
         {
           "username": "Emin2010",
-          "rank": 6,
+          "rank": 7,
           "minesPlaced": 394,
           "playerRank": 27,
           "kills": 35,
