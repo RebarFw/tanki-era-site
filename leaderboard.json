@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T05:00:01.037+00:00",
+  "updatedAt": "2026-12-28T06:00:01.098+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -267,8 +267,17 @@
           "kdRatio": 0.2857142857142857
         },
         {
-          "username": "Lord",
+          "username": "Daddy",
           "rank": 30,
+          "minesPlaced": 14028,
+          "playerRank": 27,
+          "kills": 11,
+          "deaths": 39,
+          "kdRatio": 0.28205128205128205
+        },
+        {
+          "username": "Lord",
+          "rank": 31,
           "minesPlaced": 13747,
           "playerRank": 27,
           "kills": 0,
@@ -277,21 +286,12 @@
         },
         {
           "username": "marble",
-          "rank": 31,
+          "rank": 32,
           "minesPlaced": 11663,
           "playerRank": 27,
           "kills": 4,
           "deaths": 10,
           "kdRatio": 0.4
-        },
-        {
-          "username": "Daddy",
-          "rank": 32,
-          "minesPlaced": 9778,
-          "playerRank": 27,
-          "kills": 11,
-          "deaths": 34,
-          "kdRatio": 0.3235294117647059
         },
         {
           "username": "hhh",
@@ -532,8 +532,17 @@
           "kdRatio": 0.6450704225352113
         },
         {
-          "username": "ddd",
+          "username": "Daddy",
           "rank": 2,
+          "minesPlaced": 4250,
+          "playerRank": 27,
+          "kills": 11,
+          "deaths": 39,
+          "kdRatio": 0.28205128205128205
+        },
+        {
+          "username": "ddd",
+          "rank": 3,
           "minesPlaced": 1094,
           "playerRank": 27,
           "kills": 113,
