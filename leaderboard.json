@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T13:00:00.274+00:00",
+  "updatedAt": "2026-12-28T14:00:01.094+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -33,22 +33,22 @@
           "kdRatio": 1.1517241379310346
         },
         {
-          "username": "BMW",
+          "username": "Lex",
           "rank": 4,
+          "minesPlaced": 253836,
+          "playerRank": 27,
+          "kills": 48,
+          "deaths": 124,
+          "kdRatio": 0.3870967741935484
+        },
+        {
+          "username": "BMW",
+          "rank": 5,
           "minesPlaced": 251105,
           "playerRank": 27,
           "kills": 15,
           "deaths": 55,
           "kdRatio": 0.2727272727272727
-        },
-        {
-          "username": "Lex",
-          "rank": 5,
-          "minesPlaced": 238499,
-          "playerRank": 27,
-          "kills": 48,
-          "deaths": 123,
-          "kdRatio": 0.3902439024390244
         },
         {
           "username": "Owner",
@@ -532,8 +532,17 @@
           "kdRatio": 0.6450704225352113
         },
         {
-          "username": "KOA_control",
+          "username": "Lex",
           "rank": 2,
+          "minesPlaced": 15337,
+          "playerRank": 27,
+          "kills": 48,
+          "deaths": 124,
+          "kdRatio": 0.3870967741935484
+        },
+        {
+          "username": "KOA_control",
+          "rank": 3,
           "minesPlaced": 7908,
           "playerRank": 27,
           "kills": 30,
@@ -542,7 +551,7 @@
         },
         {
           "username": "Daddy",
-          "rank": 3,
+          "rank": 4,
           "minesPlaced": 4250,
           "playerRank": 27,
           "kills": 11,
@@ -551,7 +560,7 @@
         },
         {
           "username": "ddd",
-          "rank": 4,
+          "rank": 5,
           "minesPlaced": 1094,
           "playerRank": 27,
           "kills": 113,
@@ -560,7 +569,7 @@
         },
         {
           "username": "Emin2010",
-          "rank": 5,
+          "rank": 6,
           "minesPlaced": 394,
           "playerRank": 27,
           "kills": 35,
