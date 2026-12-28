@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T11:00:01.097+00:00",
+  "updatedAt": "2026-12-28T12:00:01.097+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -71,7 +71,7 @@
         {
           "username": "KOA_control",
           "rank": 8,
-          "minesPlaced": 191862,
+          "minesPlaced": 199770,
           "playerRank": 27,
           "kills": 30,
           "deaths": 106,
@@ -402,22 +402,22 @@
           "kdRatio": 0.0
         },
         {
-          "username": "Tester",
+          "username": "Emin2010",
           "rank": 45,
+          "minesPlaced": 640,
+          "playerRank": 27,
+          "kills": 35,
+          "deaths": 118,
+          "kdRatio": 0.2966101694915254
+        },
+        {
+          "username": "Tester",
+          "rank": 46,
           "minesPlaced": 632,
           "playerRank": 27,
           "kills": 1,
           "deaths": 9,
           "kdRatio": 0.1111111111111111
-        },
-        {
-          "username": "Emin2010",
-          "rank": 46,
-          "minesPlaced": 556,
-          "playerRank": 27,
-          "kills": 35,
-          "deaths": 117,
-          "kdRatio": 0.29914529914529914
         },
         {
           "username": "MateusA7X",
@@ -532,8 +532,17 @@
           "kdRatio": 0.6450704225352113
         },
         {
-          "username": "Daddy",
+          "username": "KOA_control",
           "rank": 2,
+          "minesPlaced": 7908,
+          "playerRank": 27,
+          "kills": 30,
+          "deaths": 106,
+          "kdRatio": 0.2830188679245283
+        },
+        {
+          "username": "Daddy",
+          "rank": 3,
           "minesPlaced": 4250,
           "playerRank": 27,
           "kills": 11,
@@ -542,7 +551,7 @@
         },
         {
           "username": "ddd",
-          "rank": 3,
+          "rank": 4,
           "minesPlaced": 1094,
           "playerRank": 27,
           "kills": 113,
@@ -551,12 +560,12 @@
         },
         {
           "username": "Emin2010",
-          "rank": 4,
-          "minesPlaced": 310,
+          "rank": 5,
+          "minesPlaced": 394,
           "playerRank": 27,
           "kills": 35,
-          "deaths": 117,
-          "kdRatio": 0.29914529914529914
+          "deaths": 118,
+          "kdRatio": 0.2966101694915254
         }
       ],
       "weekStart": "2026-12-28",
