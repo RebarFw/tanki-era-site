@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T04:00:01.141+00:00",
+  "updatedAt": "2026-12-28T05:00:01.037+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -143,7 +143,7 @@
         {
           "username": "ddd",
           "rank": 16,
-          "minesPlaced": 77880,
+          "minesPlaced": 78974,
           "playerRank": 27,
           "kills": 113,
           "deaths": 83,
@@ -530,6 +530,15 @@
           "kills": 458,
           "deaths": 710,
           "kdRatio": 0.6450704225352113
+        },
+        {
+          "username": "ddd",
+          "rank": 2,
+          "minesPlaced": 1094,
+          "playerRank": 27,
+          "kills": 113,
+          "deaths": 83,
+          "kdRatio": 1.3614457831325302
         }
       ],
       "weekStart": "2026-12-28",
