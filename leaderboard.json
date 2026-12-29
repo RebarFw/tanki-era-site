@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T12:00:01.168+00:00",
+  "updatedAt": "2026-12-29T13:00:01.366+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -8,7 +8,7 @@
         {
           "username": "LoveSick",
           "rank": 1,
-          "minesPlaced": 1544432,
+          "minesPlaced": 1548945,
           "playerRank": 38,
           "kills": 458,
           "deaths": 716,
@@ -35,7 +35,7 @@
         {
           "username": "Lex",
           "rank": 4,
-          "minesPlaced": 253836,
+          "minesPlaced": 254798,
           "playerRank": 27,
           "kills": 48,
           "deaths": 124,
@@ -251,11 +251,11 @@
         {
           "username": "Daddy",
           "rank": 28,
-          "minesPlaced": 23059,
+          "minesPlaced": 23603,
           "playerRank": 27,
           "kills": 12,
-          "deaths": 43,
-          "kdRatio": 0.27906976744186046
+          "deaths": 44,
+          "kdRatio": 0.2727272727272727
         },
         {
           "username": "Tibo",
@@ -525,7 +525,7 @@
         {
           "username": "LoveSick",
           "rank": 1,
-          "minesPlaced": 119751,
+          "minesPlaced": 124264,
           "playerRank": 38,
           "kills": 458,
           "deaths": 716,
@@ -534,7 +534,7 @@
         {
           "username": "Lex",
           "rank": 2,
-          "minesPlaced": 15337,
+          "minesPlaced": 16299,
           "playerRank": 27,
           "kills": 48,
           "deaths": 124,
@@ -543,11 +543,11 @@
         {
           "username": "Daddy",
           "rank": 3,
-          "minesPlaced": 13281,
+          "minesPlaced": 13825,
           "playerRank": 27,
           "kills": 12,
-          "deaths": 43,
-          "kdRatio": 0.27906976744186046
+          "deaths": 44,
+          "kdRatio": 0.2727272727272727
         },
         {
           "username": "KOA_control",
