@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T15:00:01.082+00:00",
+  "updatedAt": "2026-12-29T16:00:01.169+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -152,7 +152,7 @@
         {
           "username": "Y.9",
           "rank": 17,
-          "minesPlaced": 51529,
+          "minesPlaced": 52231,
           "playerRank": 27,
           "kills": 7,
           "deaths": 32,
@@ -577,22 +577,22 @@
           "kdRatio": 1.3614457831325302
         },
         {
-          "username": "Emin2010",
+          "username": "Y.9",
           "rank": 7,
+          "minesPlaced": 1076,
+          "playerRank": 27,
+          "kills": 7,
+          "deaths": 32,
+          "kdRatio": 0.21875
+        },
+        {
+          "username": "Emin2010",
+          "rank": 8,
           "minesPlaced": 394,
           "playerRank": 27,
           "kills": 35,
           "deaths": 118,
           "kdRatio": 0.2966101694915254
-        },
-        {
-          "username": "Y.9",
-          "rank": 8,
-          "minesPlaced": 375,
-          "playerRank": 27,
-          "kills": 7,
-          "deaths": 32,
-          "kdRatio": 0.21875
         }
       ],
       "weekStart": "2026-12-28",
