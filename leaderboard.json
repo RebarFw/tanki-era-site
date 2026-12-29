@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T20:00:01.064+00:00",
+  "updatedAt": "2026-12-29T21:00:01.054+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -8,7 +8,7 @@
         {
           "username": "LoveSick",
           "rank": 1,
-          "minesPlaced": 1620406,
+          "minesPlaced": 1620917,
           "playerRank": 38,
           "kills": 458,
           "deaths": 726,
@@ -525,7 +525,7 @@
         {
           "username": "LoveSick",
           "rank": 1,
-          "minesPlaced": 195725,
+          "minesPlaced": 196236,
           "playerRank": 38,
           "kills": 458,
           "deaths": 726,
