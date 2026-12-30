@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T11:00:00.536+00:00",
+  "updatedAt": "2026-12-30T12:00:00.621+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -8,7 +8,7 @@
         {
           "username": "LoveSick",
           "rank": 1,
-          "minesPlaced": 1668999,
+          "minesPlaced": 1701236,
           "playerRank": 27,
           "kills": 458,
           "deaths": 728,
@@ -53,11 +53,11 @@
         {
           "username": "KOA_control",
           "rank": 6,
-          "minesPlaced": 216279,
+          "minesPlaced": 222404,
           "playerRank": 27,
           "kills": 30,
-          "deaths": 110,
-          "kdRatio": 0.2727272727272727
+          "deaths": 111,
+          "kdRatio": 0.2702702702702703
         },
         {
           "username": "None",
@@ -107,11 +107,11 @@
         {
           "username": "Monkey",
           "rank": 12,
-          "minesPlaced": 137295,
+          "minesPlaced": 142396,
           "playerRank": 27,
           "kills": 43,
-          "deaths": 143,
-          "kdRatio": 0.3006993006993007
+          "deaths": 144,
+          "kdRatio": 0.2986111111111111
         },
         {
           "username": "King",
@@ -525,7 +525,7 @@
         {
           "username": "LoveSick",
           "rank": 1,
-          "minesPlaced": 244318,
+          "minesPlaced": 276555,
           "playerRank": 27,
           "kills": 458,
           "deaths": 728,
@@ -543,11 +543,11 @@
         {
           "username": "KOA_control",
           "rank": 3,
-          "minesPlaced": 24417,
+          "minesPlaced": 30543,
           "playerRank": 27,
           "kills": 30,
-          "deaths": 110,
-          "kdRatio": 0.2727272727272727
+          "deaths": 111,
+          "kdRatio": 0.2702702702702703
         },
         {
           "username": "Daddy",
@@ -561,11 +561,11 @@
         {
           "username": "Monkey",
           "rank": 5,
-          "minesPlaced": 9594,
+          "minesPlaced": 14695,
           "playerRank": 27,
           "kills": 43,
-          "deaths": 143,
-          "kdRatio": 0.3006993006993007
+          "deaths": 144,
+          "kdRatio": 0.2986111111111111
         },
         {
           "username": "None",
