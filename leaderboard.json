@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T20:00:00.434+00:00",
+  "updatedAt": "2026-12-30T21:00:00.460+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -8,7 +8,7 @@
         {
           "username": "LoveSick",
           "rank": 1,
-          "minesPlaced": 1728721,
+          "minesPlaced": 1729276,
           "playerRank": 28,
           "kills": 458,
           "deaths": 730,
@@ -35,11 +35,11 @@
         {
           "username": "Lex",
           "rank": 4,
-          "minesPlaced": 283708,
+          "minesPlaced": 291421,
           "playerRank": 27,
           "kills": 50,
-          "deaths": 133,
-          "kdRatio": 0.37593984962406013
+          "deaths": 134,
+          "kdRatio": 0.373134328358209
         },
         {
           "username": "BMW",
@@ -89,7 +89,7 @@
         {
           "username": "LIGHT-IN-THE-DARK",
           "rank": 10,
-          "minesPlaced": 176533,
+          "minesPlaced": 177026,
           "playerRank": 27,
           "kills": 55,
           "deaths": 224,
@@ -525,7 +525,7 @@
         {
           "username": "LoveSick",
           "rank": 1,
-          "minesPlaced": 304040,
+          "minesPlaced": 304596,
           "playerRank": 28,
           "kills": 458,
           "deaths": 730,
@@ -534,11 +534,11 @@
         {
           "username": "Lex",
           "rank": 2,
-          "minesPlaced": 45209,
+          "minesPlaced": 52922,
           "playerRank": 27,
           "kills": 50,
-          "deaths": 133,
-          "kdRatio": 0.37593984962406013
+          "deaths": 134,
+          "kdRatio": 0.373134328358209
         },
         {
           "username": "KOA_control",
@@ -613,8 +613,17 @@
           "kdRatio": 1.3614457831325302
         },
         {
-          "username": "Emin2010",
+          "username": "LIGHT-IN-THE-DARK",
           "rank": 11,
+          "minesPlaced": 493,
+          "playerRank": 27,
+          "kills": 55,
+          "deaths": 224,
+          "kdRatio": 0.24553571428571427
+        },
+        {
+          "username": "Emin2010",
+          "rank": 12,
           "minesPlaced": 394,
           "playerRank": 27,
           "kills": 35,
@@ -623,7 +632,7 @@
         },
         {
           "username": "Angel",
-          "rank": 12,
+          "rank": 13,
           "minesPlaced": 1,
           "playerRank": 27,
           "kills": 172,
