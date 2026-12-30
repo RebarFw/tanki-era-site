@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T07:00:00.472+00:00",
+  "updatedAt": "2026-12-30T08:00:00.441+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -105,22 +105,22 @@
           "kdRatio": 0.9238095238095239
         },
         {
-          "username": "King",
+          "username": "Monkey",
           "rank": 12,
+          "minesPlaced": 137295,
+          "playerRank": 27,
+          "kills": 43,
+          "deaths": 143,
+          "kdRatio": 0.3006993006993007
+        },
+        {
+          "username": "King",
+          "rank": 13,
           "minesPlaced": 133201,
           "playerRank": 27,
           "kills": 84,
           "deaths": 132,
           "kdRatio": 0.6363636363636364
-        },
-        {
-          "username": "Monkey",
-          "rank": 13,
-          "minesPlaced": 128296,
-          "playerRank": 27,
-          "kills": 43,
-          "deaths": 140,
-          "kdRatio": 0.30714285714285716
         },
         {
           "username": "Devil",
@@ -559,8 +559,17 @@
           "kdRatio": 0.2727272727272727
         },
         {
-          "username": "None",
+          "username": "Monkey",
           "rank": 5,
+          "minesPlaced": 9594,
+          "playerRank": 27,
+          "kills": 43,
+          "deaths": 143,
+          "kdRatio": 0.3006993006993007
+        },
+        {
+          "username": "None",
+          "rank": 6,
           "minesPlaced": 6915,
           "playerRank": 27,
           "kills": 69,
@@ -569,7 +578,7 @@
         },
         {
           "username": "Lukas",
-          "rank": 6,
+          "rank": 7,
           "minesPlaced": 1321,
           "playerRank": 27,
           "kills": 167,
@@ -578,7 +587,7 @@
         },
         {
           "username": "ddd",
-          "rank": 7,
+          "rank": 8,
           "minesPlaced": 1094,
           "playerRank": 27,
           "kills": 113,
@@ -587,21 +596,12 @@
         },
         {
           "username": "Y.9",
-          "rank": 8,
+          "rank": 9,
           "minesPlaced": 1076,
           "playerRank": 27,
           "kills": 7,
           "deaths": 32,
           "kdRatio": 0.21875
-        },
-        {
-          "username": "Monkey",
-          "rank": 9,
-          "minesPlaced": 595,
-          "playerRank": 27,
-          "kills": 43,
-          "deaths": 140,
-          "kdRatio": 0.30714285714285716
         },
         {
           "username": "Emin2010",
