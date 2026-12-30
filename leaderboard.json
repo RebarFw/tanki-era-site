@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T21:00:00.460+00:00",
+  "updatedAt": "2026-12-30T22:00:00.540+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -8,7 +8,7 @@
         {
           "username": "LoveSick",
           "rank": 1,
-          "minesPlaced": 1729276,
+          "minesPlaced": 1746387,
           "playerRank": 28,
           "kills": 458,
           "deaths": 730,
@@ -89,11 +89,11 @@
         {
           "username": "LIGHT-IN-THE-DARK",
           "rank": 10,
-          "minesPlaced": 177026,
+          "minesPlaced": 182790,
           "playerRank": 27,
           "kills": 55,
-          "deaths": 224,
-          "kdRatio": 0.24553571428571427
+          "deaths": 225,
+          "kdRatio": 0.24444444444444444
         },
         {
           "username": "Sexy",
@@ -525,7 +525,7 @@
         {
           "username": "LoveSick",
           "rank": 1,
-          "minesPlaced": 304596,
+          "minesPlaced": 321706,
           "playerRank": 28,
           "kills": 458,
           "deaths": 730,
@@ -595,8 +595,17 @@
           "kdRatio": 0.7840909090909091
         },
         {
-          "username": "Lukas",
+          "username": "LIGHT-IN-THE-DARK",
           "rank": 9,
+          "minesPlaced": 6257,
+          "playerRank": 27,
+          "kills": 55,
+          "deaths": 225,
+          "kdRatio": 0.24444444444444444
+        },
+        {
+          "username": "Lukas",
+          "rank": 10,
           "minesPlaced": 1321,
           "playerRank": 27,
           "kills": 167,
@@ -605,21 +614,12 @@
         },
         {
           "username": "ddd",
-          "rank": 10,
+          "rank": 11,
           "minesPlaced": 1094,
           "playerRank": 27,
           "kills": 113,
           "deaths": 83,
           "kdRatio": 1.3614457831325302
-        },
-        {
-          "username": "LIGHT-IN-THE-DARK",
-          "rank": 11,
-          "minesPlaced": 493,
-          "playerRank": 27,
-          "kills": 55,
-          "deaths": 224,
-          "kdRatio": 0.24553571428571427
         },
         {
           "username": "Emin2010",
