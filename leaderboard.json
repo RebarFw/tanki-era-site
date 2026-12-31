@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T03:00:00.529+00:00",
+  "updatedAt": "2026-12-31T04:00:00.494+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -485,11 +485,11 @@
         {
           "username": "cyt387",
           "rank": 54,
-          "minesPlaced": 25,
+          "minesPlaced": 32,
           "playerRank": 27,
-          "kills": 0,
-          "deaths": 0,
-          "kdRatio": 0.0
+          "kills": 1,
+          "deaths": 6,
+          "kdRatio": 0.16666666666666666
         },
         {
           "username": "test1",
@@ -642,11 +642,11 @@
         {
           "username": "cyt387",
           "rank": 13,
-          "minesPlaced": 25,
+          "minesPlaced": 32,
           "playerRank": 27,
-          "kills": 0,
-          "deaths": 0,
-          "kdRatio": 0.0
+          "kills": 1,
+          "deaths": 6,
+          "kdRatio": 0.16666666666666666
         },
         {
           "username": "Angel",
