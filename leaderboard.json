@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T20:00:00.445+00:00",
+  "updatedAt": "2026-12-31T21:00:00.498+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -11,8 +11,8 @@
           "minesPlaced": 1795669,
           "playerRank": 28,
           "kills": 458,
-          "deaths": 735,
-          "kdRatio": 0.6231292517006802
+          "deaths": 742,
+          "kdRatio": 0.6172506738544474
         },
         {
           "username": "Love",
@@ -537,8 +537,8 @@
           "minesPlaced": 370988,
           "playerRank": 28,
           "kills": 458,
-          "deaths": 735,
-          "kdRatio": 0.6231292517006802
+          "deaths": 742,
+          "kdRatio": 0.6172506738544474
         },
         {
           "username": "KOA_control",
