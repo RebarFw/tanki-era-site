@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T02:00:00.468+00:00",
+  "updatedAt": "2026-12-31T03:00:00.529+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -483,8 +483,17 @@
           "kdRatio": 0.0
         },
         {
-          "username": "test1",
+          "username": "cyt387",
           "rank": 54,
+          "minesPlaced": 25,
+          "playerRank": 27,
+          "kills": 0,
+          "deaths": 0,
+          "kdRatio": 0.0
+        },
+        {
+          "username": "test1",
+          "rank": 55,
           "minesPlaced": 5,
           "playerRank": 27,
           "kills": 0,
@@ -493,7 +502,7 @@
         },
         {
           "username": "Adam",
-          "rank": 55,
+          "rank": 56,
           "minesPlaced": 2,
           "playerRank": 27,
           "kills": 0,
@@ -502,7 +511,7 @@
         },
         {
           "username": "123",
-          "rank": 56,
+          "rank": 57,
           "minesPlaced": 1,
           "playerRank": 27,
           "kills": 0,
@@ -511,7 +520,7 @@
         },
         {
           "username": "Creative",
-          "rank": 57,
+          "rank": 58,
           "minesPlaced": 1,
           "playerRank": 27,
           "kills": 6,
@@ -631,8 +640,17 @@
           "kdRatio": 0.2966101694915254
         },
         {
-          "username": "Angel",
+          "username": "cyt387",
           "rank": 13,
+          "minesPlaced": 25,
+          "playerRank": 27,
+          "kills": 0,
+          "deaths": 0,
+          "kdRatio": 0.0
+        },
+        {
+          "username": "Angel",
+          "rank": 14,
           "minesPlaced": 1,
           "playerRank": 27,
           "kills": 172,
