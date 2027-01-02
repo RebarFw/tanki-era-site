@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T12:00:00.577+00:00",
+  "updatedAt": "2027-01-02T13:00:00.599+00:00",
   "refreshIntervalSeconds": 3600,
   "periods": {
     "alltime": {
@@ -29,8 +29,8 @@
           "minesPlaced": 495305,
           "playerRank": 27,
           "kills": 167,
-          "deaths": 146,
-          "kdRatio": 1.143835616438356
+          "deaths": 147,
+          "kdRatio": 1.1360544217687074
         },
         {
           "username": "Lex",
@@ -627,8 +627,8 @@
           "minesPlaced": 6251,
           "playerRank": 27,
           "kills": 167,
-          "deaths": 146,
-          "kdRatio": 1.143835616438356
+          "deaths": 147,
+          "kdRatio": 1.1360544217687074
         },
         {
           "username": "marble",
